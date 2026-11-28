@@ -1,0 +1,21 @@
+{
+ "shot": "verse2_cell_division_light",
+ "take": 3,
+ "job": "secondlaw/verse2_cell_division_light-b8dbd4d7c7",
+ "model": "minimax/h3",
+ "res": "2K",
+ "duration": 10,
+ "est_usd": 1.3,
+ "est_basis": "10s x 0.13 (@2k (per second))",
+ "state": "error",
+ "submitted": 1795845174.0303788,
+ "spec": "assets/generated/video/verse2_cell_division_light/take_3.spec.json",
+ "notes": "round2 h3 alternative, same prompt",
+ "prompt": "Mineral pigment grains on a warm black ground (#0A0908), visible granular sand texture, ground lapis (#26619C), cinnabar (#D2412F), malachite (#1F7A5A) and ochre (#C8902E) pigment, touches of gold leaf (#D4AF37), thin glowing pale-gold (#F3E3B0) and cool-white (#E8F1FF) light linework like hologram outlines or the linework of an astronomical survey plate, matte surfaces, analog film grain, calm, quiet, high detail. Static camera, flat diagram plane. Drawn only in hair-thin glowing pale-gold and cool-white light lines: the pinched figure-eight cell outline completes its division into two round cells, then each of those pinches and divides, and their daughters divide again, generation after generation; new small outlines keep budding outward from the first pair, a few more every second, so the loose irregular cluster of many cells of different sizes grows continuously and only fills the frame at the very end. Older outlines dim slightly like older traces. The pigment ground stays still. Lines stay thin, like a survey-plate line drawing; the cluster is irregular, never a circle, ring or grid. No people, no faces, no hands, no text, no letters or numbers, no symmetric or radial layout, no mandala. Everything moves forward only, never reverses. Slow, calm, quiet motion. One single continuous unbroken shot: no cuts, no dissolves, no cross-fades, no scene change; every change happens gradually. Avoid: glossy, plastic, lens flare, bokeh, nebula, galaxy, space imagery, anime, cartoon, text, letters, numbers, watermark, logo, faces, people, hands, mandala structure, symmetric radial pattern, soft digital blur, oversaturated neon.",
+ "first_frame": "assets/generated/keyframes/verse2_cell_division_light/verse2_cell_division_light__v2.png",
+ "last_frame": "assets/generated/keyframes/verse2_cell_division_light/verse2_cell_division_light__end.png",
+ "reference_images": [],
+ "reference_audio": null,
+ "error": "7003: User Input Error",
+ "refunded": true
+}

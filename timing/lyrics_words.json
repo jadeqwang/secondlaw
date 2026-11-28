@@ -1,0 +1,1290 @@
+{
+ "meta": {
+  "clip_id": "53a274a7-0a8f-4bdf-9440-114826948bdf",
+  "duration_s": 216.52,
+  "bpm": 100.0,
+  "key": "Bb minor",
+  "timing_source": "reconciled: Suno alignment + wav2vec2-CTC (MMS_FA) + stable-ts(large-v3), disagreements >80 ms resolved on vocal-stem evidence (timing/acoustics.py, raw/reconcile_log.json)",
+  "note": "Times in seconds on the song clock, before lyric_offset_ms."
+ },
+ "lines": [
+  {
+   "line": 1,
+   "section": "verse1",
+   "text": "You told me even the darkest star",
+   "words": [
+    {
+     "word": "You",
+     "start": 25.03,
+     "end": 25.25
+    },
+    {
+     "word": "told",
+     "start": 25.25,
+     "end": 25.707
+    },
+    {
+     "word": "me",
+     "start": 25.707,
+     "end": 26.367
+    },
+    {
+     "word": "even",
+     "start": 26.367,
+     "end": 27.207
+    },
+    {
+     "word": "the",
+     "start": 27.207,
+     "end": 27.753
+    },
+    {
+     "word": "darkest",
+     "start": 27.753,
+     "end": 29.82
+    },
+    {
+     "word": "star",
+     "start": 29.82,
+     "end": 30.75
+    }
+   ],
+   "start": 25.03,
+   "end": 30.75
+  },
+  {
+   "line": 2,
+   "section": "verse1",
+   "text": "Remembers every single trace",
+   "words": [
+    {
+     "word": "Remembers",
+     "start": 34.68,
+     "end": 35.993
+    },
+    {
+     "word": "every",
+     "start": 35.993,
+     "end": 37.09
+    },
+    {
+     "word": "single",
+     "start": 37.09,
+     "end": 39.355
+    },
+    {
+     "word": "trace",
+     "start": 39.355,
+     "end": 40.209
+    }
+   ],
+   "start": 34.68,
+   "end": 40.209
+  },
+  {
+   "line": 3,
+   "section": "verse1",
+   "text": "Written in a veil of light",
+   "words": [
+    {
+     "word": "Written",
+     "start": 44.47,
+     "end": 45.479
+    },
+    {
+     "word": "in",
+     "start": 45.479,
+     "end": 46.062
+    },
+    {
+     "word": "a",
+     "start": 46.062,
+     "end": 46.94
+    },
+    {
+     "word": "veil",
+     "start": 46.94,
+     "end": 48.482
+    },
+    {
+     "word": "of",
+     "start": 48.482,
+     "end": 49.031
+    },
+    {
+     "word": "light",
+     "start": 49.031,
+     "end": 52.181
+    }
+   ],
+   "start": 44.47,
+   "end": 52.181
+  },
+  {
+   "line": 4,
+   "section": "verse1",
+   "text": "Nothing time can quite erase",
+   "words": [
+    {
+     "word": "Nothing",
+     "start": 54.03,
+     "end": 55.009
+    },
+    {
+     "word": "time",
+     "start": 55.009,
+     "end": 55.662
+    },
+    {
+     "word": "can",
+     "start": 55.662,
+     "end": 56.313
+    },
+    {
+     "word": "quite",
+     "start": 56.313,
+     "end": 58.175
+    },
+    {
+     "word": "erase",
+     "start": 58.175,
+     "end": 59.285
+    }
+   ],
+   "start": 54.03,
+   "end": 59.285
+  },
+  {
+   "line": 5,
+   "section": "chorus1",
+   "text": "A thousand timelines run",
+   "words": [
+    {
+     "word": "A",
+     "start": 62.29,
+     "end": 62.506
+    },
+    {
+     "word": "thousand",
+     "start": 62.506,
+     "end": 63.457
+    },
+    {
+     "word": "timelines",
+     "start": 63.457,
+     "end": 64.649
+    },
+    {
+     "word": "run",
+     "start": 64.649,
+     "end": 65.332
+    }
+   ],
+   "start": 62.29,
+   "end": 65.332
+  },
+  {
+   "line": 6,
+   "section": "chorus1",
+   "text": "Mandala scatters every turn",
+   "words": [
+    {
+     "word": "Mandala",
+     "start": 67.037,
+     "end": 67.87
+    },
+    {
+     "word": "scatters",
+     "start": 67.87,
+     "end": 68.669
+    },
+    {
+     "word": "every",
+     "start": 68.669,
+     "end": 69.398
+    },
+    {
+     "word": "turn",
+     "start": 69.398,
+     "end": 71.228
+    }
+   ],
+   "start": 67.037,
+   "end": 71.228
+  },
+  {
+   "line": 7,
+   "section": "chorus1",
+   "text": "Let the colors come undone",
+   "words": [
+    {
+     "word": "Let",
+     "start": 71.532,
+     "end": 71.807
+    },
+    {
+     "word": "the",
+     "start": 71.807,
+     "end": 72.028
+    },
+    {
+     "word": "colors",
+     "start": 72.028,
+     "end": 72.989
+    },
+    {
+     "word": "come",
+     "start": 72.989,
+     "end": 73.668
+    },
+    {
+     "word": "undone",
+     "start": 73.668,
+     "end": 77.424
+    }
+   ],
+   "start": 71.532,
+   "end": 77.424
+  },
+  {
+   "line": 8,
+   "section": "chorus1",
+   "text": "Manuscripts don't burn",
+   "words": [
+    {
+     "word": "Manuscripts",
+     "start": 78.131,
+     "end": 79.33
+    },
+    {
+     "word": "don't",
+     "start": 79.33,
+     "end": 79.76,
+     "corrected": "confirmed: stop closure 79.29-79.31 after 'scripts', 'd' burst 79.33, whispered vowel decays to 79.75; silence 79.77-79.93. Suno 79.352-79.733 was right within 25 ms"
+    },
+    {
+     "word": "burn",
+     "start": 79.94,
+     "end": 80.63,
+     "corrected": "confirmed: 'b' burst 79.95, vowel 80.0-80.62. Suno start right; Suno end 80.251 was 0.38 s early"
+    }
+   ],
+   "start": 78.131,
+   "end": 80.63
+  },
+  {
+   "line": 9,
+   "section": "verse2",
+   "text": "A woman's ghost in every cell",
+   "words": [
+    {
+     "word": "A",
+     "start": 121.02,
+     "end": 121.203
+    },
+    {
+     "word": "woman's",
+     "start": 121.203,
+     "end": 122.202
+    },
+    {
+     "word": "ghost",
+     "start": 122.202,
+     "end": 123.245
+    },
+    {
+     "word": "in",
+     "start": 123.245,
+     "end": 123.866
+    },
+    {
+     "word": "every",
+     "start": 123.866,
+     "end": 125.55
+    },
+    {
+     "word": "cell",
+     "start": 125.55,
+     "end": 126.552
+    }
+   ],
+   "start": 121.02,
+   "end": 126.552
+  },
+  {
+   "line": 10,
+   "section": "verse2",
+   "text": "A thousand echoes of her name",
+   "words": [
+    {
+     "word": "A",
+     "start": 130.62,
+     "end": 130.875
+    },
+    {
+     "word": "thousand",
+     "start": 130.875,
+     "end": 131.93
+    },
+    {
+     "word": "echoes",
+     "start": 131.93,
+     "end": 133.4
+    },
+    {
+     "word": "of",
+     "start": 133.4,
+     "end": 134.808
+    },
+    {
+     "word": "her",
+     "start": 134.808,
+     "end": 135.387
+    },
+    {
+     "word": "name",
+     "start": 135.387,
+     "end": 136.959
+    }
+   ],
+   "start": 130.62,
+   "end": 136.959
+  },
+  {
+   "line": 11,
+   "section": "verse2",
+   "text": "Though the years dissolve away",
+   "words": [
+    {
+     "word": "Though",
+     "start": 140.34,
+     "end": 140.866
+    },
+    {
+     "word": "the",
+     "start": 140.866,
+     "end": 141.395
+    },
+    {
+     "word": "years",
+     "start": 141.395,
+     "end": 142.03,
+     "corrected": "start agreed by Suno/CTC (consonant 141.35-141.47, C#4 vowel 141.47-141.83); end after final 's' frication 141.86-142.00 and RMS dip at 142.01"
+    },
+    {
+     "word": "dissolve",
+     "start": 142.03,
+     "end": 144.49,
+     "corrected": "'d' 142.03, 'di' on Ab4->Bb4 142.13-142.65, 'ss' frication 142.67-142.97, 'solve' held on F4 143.00-144.19, 'l' drop to Eb4 144.22-144.37, devoiced 'v' 144.40-144.49. Suno had 142.765-142.859 (94 ms, wrong)"
+    },
+    {
+     "word": "away",
+     "start": 144.49,
+     "end": 147.99,
+     "corrected": "'a' on Eb4 144.51-145.00, 'way' from F4 at 145.03, melisma F4->Eb4->C4 held to ~147.95. Suno had 142.859-145.542"
+    }
+   ],
+   "start": 140.34,
+   "end": 147.99
+  },
+  {
+   "line": 12,
+   "section": "verse2",
+   "text": "Her hologram remains the same",
+   "words": [
+    {
+     "word": "Her",
+     "start": 149.805,
+     "end": 150.062
+    },
+    {
+     "word": "hologram",
+     "start": 150.062,
+     "end": 152.247
+    },
+    {
+     "word": "remains",
+     "start": 152.247,
+     "end": 153.96
+    },
+    {
+     "word": "the",
+     "start": 153.96,
+     "end": 154.36
+    },
+    {
+     "word": "same",
+     "start": 154.36,
+     "end": 155.646
+    }
+   ],
+   "start": 149.805,
+   "end": 155.646
+  },
+  {
+   "line": 13,
+   "section": "chorus2",
+   "text": "A thousand timelines run",
+   "words": [
+    {
+     "word": "A",
+     "start": 158.25,
+     "end": 158.497
+    },
+    {
+     "word": "thousand",
+     "start": 158.497,
+     "end": 159.446
+    },
+    {
+     "word": "timelines",
+     "start": 159.446,
+     "end": 160.631
+    },
+    {
+     "word": "run",
+     "start": 160.631,
+     "end": 161.463
+    }
+   ],
+   "start": 158.25,
+   "end": 161.463
+  },
+  {
+   "line": 14,
+   "section": "chorus2",
+   "text": "Mandala scatters every turn",
+   "words": [
+    {
+     "word": "Mandala",
+     "start": 163.029,
+     "end": 163.861
+    },
+    {
+     "word": "scatters",
+     "start": 163.861,
+     "end": 164.652
+    },
+    {
+     "word": "every",
+     "start": 164.652,
+     "end": 165.238
+    },
+    {
+     "word": "turn",
+     "start": 165.238,
+     "end": 167.22
+    }
+   ],
+   "start": 163.029,
+   "end": 167.22
+  },
+  {
+   "line": 15,
+   "section": "chorus2",
+   "text": "Let the colors come undone",
+   "words": [
+    {
+     "word": "Let",
+     "start": 167.527,
+     "end": 167.813
+    },
+    {
+     "word": "the",
+     "start": 167.813,
+     "end": 168.004
+    },
+    {
+     "word": "colors",
+     "start": 168.004,
+     "end": 168.987
+    },
+    {
+     "word": "come",
+     "start": 168.987,
+     "end": 169.634
+    },
+    {
+     "word": "undone",
+     "start": 169.634,
+     "end": 172.508
+    }
+   ],
+   "start": 167.527,
+   "end": 172.508
+  },
+  {
+   "line": 16,
+   "section": "chorus2",
+   "text": "Manuscripts don't burn",
+   "words": [
+    {
+     "word": "Manuscripts",
+     "start": 174.12,
+     "end": 175.31
+    },
+    {
+     "word": "don't",
+     "start": 175.31,
+     "end": 175.72,
+     "corrected": "confirmed: closure 175.27-175.29, 'd' burst 175.31-175.35 (Suno 175.346, 35 ms late), whispered vowel to 175.70; silence 175.75-175.91"
+    },
+    {
+     "word": "burn",
+     "start": 175.93,
+     "end": 176.56,
+     "corrected": "confirmed: 'b' burst 175.93, vowel to 176.56. Suno end 176.237 early"
+    }
+   ],
+   "start": 174.12,
+   "end": 176.56
+  },
+  {
+   "line": 17,
+   "section": "outro",
+   "text": "The river takes a different track",
+   "words": [
+    {
+     "word": "The",
+     "start": 183.35,
+     "end": 183.713
+    },
+    {
+     "word": "river",
+     "start": 183.713,
+     "end": 184.272
+    },
+    {
+     "word": "takes",
+     "start": 184.272,
+     "end": 184.716
+    },
+    {
+     "word": "a",
+     "start": 184.716,
+     "end": 184.919
+    },
+    {
+     "word": "different",
+     "start": 184.919,
+     "end": 185.791
+    },
+    {
+     "word": "track",
+     "start": 185.791,
+     "end": 186.92,
+     "corrected": "voicing ends 186.91; 186.95-187.46 is unpitched breath/reverb, then a wordless C5 vocalise 187.50-190.88"
+    }
+   ],
+   "start": 183.35,
+   "end": 186.92
+  },
+  {
+   "line": 18,
+   "section": "outro",
+   "text": "Never travels back",
+   "words": [
+    {
+     "word": "Never",
+     "start": 190.906,
+     "end": 193.105
+    },
+    {
+     "word": "travels",
+     "start": 193.105,
+     "end": 194.385
+    },
+    {
+     "word": "back",
+     "start": 194.385,
+     "end": 194.95,
+     "corrected": "whispered vowel 194.43-194.95 (RMS falls below -39 dB at 194.95)"
+    }
+   ],
+   "start": 190.906,
+   "end": 194.95
+  }
+ ],
+ "words": [
+  {
+   "line": 1,
+   "section": "verse1",
+   "word_index": 0,
+   "word": "You",
+   "start": 25.03,
+   "end": 25.25
+  },
+  {
+   "line": 1,
+   "section": "verse1",
+   "word_index": 1,
+   "word": "told",
+   "start": 25.25,
+   "end": 25.707
+  },
+  {
+   "line": 1,
+   "section": "verse1",
+   "word_index": 2,
+   "word": "me",
+   "start": 25.707,
+   "end": 26.367
+  },
+  {
+   "line": 1,
+   "section": "verse1",
+   "word_index": 3,
+   "word": "even",
+   "start": 26.367,
+   "end": 27.207
+  },
+  {
+   "line": 1,
+   "section": "verse1",
+   "word_index": 4,
+   "word": "the",
+   "start": 27.207,
+   "end": 27.753
+  },
+  {
+   "line": 1,
+   "section": "verse1",
+   "word_index": 5,
+   "word": "darkest",
+   "start": 27.753,
+   "end": 29.82
+  },
+  {
+   "line": 1,
+   "section": "verse1",
+   "word_index": 6,
+   "word": "star",
+   "start": 29.82,
+   "end": 30.75
+  },
+  {
+   "line": 2,
+   "section": "verse1",
+   "word_index": 0,
+   "word": "Remembers",
+   "start": 34.68,
+   "end": 35.993
+  },
+  {
+   "line": 2,
+   "section": "verse1",
+   "word_index": 1,
+   "word": "every",
+   "start": 35.993,
+   "end": 37.09
+  },
+  {
+   "line": 2,
+   "section": "verse1",
+   "word_index": 2,
+   "word": "single",
+   "start": 37.09,
+   "end": 39.355
+  },
+  {
+   "line": 2,
+   "section": "verse1",
+   "word_index": 3,
+   "word": "trace",
+   "start": 39.355,
+   "end": 40.209
+  },
+  {
+   "line": 3,
+   "section": "verse1",
+   "word_index": 0,
+   "word": "Written",
+   "start": 44.47,
+   "end": 45.479
+  },
+  {
+   "line": 3,
+   "section": "verse1",
+   "word_index": 1,
+   "word": "in",
+   "start": 45.479,
+   "end": 46.062
+  },
+  {
+   "line": 3,
+   "section": "verse1",
+   "word_index": 2,
+   "word": "a",
+   "start": 46.062,
+   "end": 46.94
+  },
+  {
+   "line": 3,
+   "section": "verse1",
+   "word_index": 3,
+   "word": "veil",
+   "start": 46.94,
+   "end": 48.482
+  },
+  {
+   "line": 3,
+   "section": "verse1",
+   "word_index": 4,
+   "word": "of",
+   "start": 48.482,
+   "end": 49.031
+  },
+  {
+   "line": 3,
+   "section": "verse1",
+   "word_index": 5,
+   "word": "light",
+   "start": 49.031,
+   "end": 52.181
+  },
+  {
+   "line": 4,
+   "section": "verse1",
+   "word_index": 0,
+   "word": "Nothing",
+   "start": 54.03,
+   "end": 55.009
+  },
+  {
+   "line": 4,
+   "section": "verse1",
+   "word_index": 1,
+   "word": "time",
+   "start": 55.009,
+   "end": 55.662
+  },
+  {
+   "line": 4,
+   "section": "verse1",
+   "word_index": 2,
+   "word": "can",
+   "start": 55.662,
+   "end": 56.313
+  },
+  {
+   "line": 4,
+   "section": "verse1",
+   "word_index": 3,
+   "word": "quite",
+   "start": 56.313,
+   "end": 58.175
+  },
+  {
+   "line": 4,
+   "section": "verse1",
+   "word_index": 4,
+   "word": "erase",
+   "start": 58.175,
+   "end": 59.285
+  },
+  {
+   "line": 5,
+   "section": "chorus1",
+   "word_index": 0,
+   "word": "A",
+   "start": 62.29,
+   "end": 62.506
+  },
+  {
+   "line": 5,
+   "section": "chorus1",
+   "word_index": 1,
+   "word": "thousand",
+   "start": 62.506,
+   "end": 63.457
+  },
+  {
+   "line": 5,
+   "section": "chorus1",
+   "word_index": 2,
+   "word": "timelines",
+   "start": 63.457,
+   "end": 64.649
+  },
+  {
+   "line": 5,
+   "section": "chorus1",
+   "word_index": 3,
+   "word": "run",
+   "start": 64.649,
+   "end": 65.332
+  },
+  {
+   "line": 6,
+   "section": "chorus1",
+   "word_index": 0,
+   "word": "Mandala",
+   "start": 67.037,
+   "end": 67.87
+  },
+  {
+   "line": 6,
+   "section": "chorus1",
+   "word_index": 1,
+   "word": "scatters",
+   "start": 67.87,
+   "end": 68.669
+  },
+  {
+   "line": 6,
+   "section": "chorus1",
+   "word_index": 2,
+   "word": "every",
+   "start": 68.669,
+   "end": 69.398
+  },
+  {
+   "line": 6,
+   "section": "chorus1",
+   "word_index": 3,
+   "word": "turn",
+   "start": 69.398,
+   "end": 71.228
+  },
+  {
+   "line": 7,
+   "section": "chorus1",
+   "word_index": 0,
+   "word": "Let",
+   "start": 71.532,
+   "end": 71.807
+  },
+  {
+   "line": 7,
+   "section": "chorus1",
+   "word_index": 1,
+   "word": "the",
+   "start": 71.807,
+   "end": 72.028
+  },
+  {
+   "line": 7,
+   "section": "chorus1",
+   "word_index": 2,
+   "word": "colors",
+   "start": 72.028,
+   "end": 72.989
+  },
+  {
+   "line": 7,
+   "section": "chorus1",
+   "word_index": 3,
+   "word": "come",
+   "start": 72.989,
+   "end": 73.668
+  },
+  {
+   "line": 7,
+   "section": "chorus1",
+   "word_index": 4,
+   "word": "undone",
+   "start": 73.668,
+   "end": 77.424
+  },
+  {
+   "line": 8,
+   "section": "chorus1",
+   "word_index": 0,
+   "word": "Manuscripts",
+   "start": 78.131,
+   "end": 79.33
+  },
+  {
+   "line": 8,
+   "section": "chorus1",
+   "word_index": 1,
+   "word": "don't",
+   "start": 79.33,
+   "end": 79.76
+  },
+  {
+   "line": 8,
+   "section": "chorus1",
+   "word_index": 2,
+   "word": "burn",
+   "start": 79.94,
+   "end": 80.63
+  },
+  {
+   "line": 9,
+   "section": "verse2",
+   "word_index": 0,
+   "word": "A",
+   "start": 121.02,
+   "end": 121.203
+  },
+  {
+   "line": 9,
+   "section": "verse2",
+   "word_index": 1,
+   "word": "woman's",
+   "start": 121.203,
+   "end": 122.202
+  },
+  {
+   "line": 9,
+   "section": "verse2",
+   "word_index": 2,
+   "word": "ghost",
+   "start": 122.202,
+   "end": 123.245
+  },
+  {
+   "line": 9,
+   "section": "verse2",
+   "word_index": 3,
+   "word": "in",
+   "start": 123.245,
+   "end": 123.866
+  },
+  {
+   "line": 9,
+   "section": "verse2",
+   "word_index": 4,
+   "word": "every",
+   "start": 123.866,
+   "end": 125.55
+  },
+  {
+   "line": 9,
+   "section": "verse2",
+   "word_index": 5,
+   "word": "cell",
+   "start": 125.55,
+   "end": 126.552
+  },
+  {
+   "line": 10,
+   "section": "verse2",
+   "word_index": 0,
+   "word": "A",
+   "start": 130.62,
+   "end": 130.875
+  },
+  {
+   "line": 10,
+   "section": "verse2",
+   "word_index": 1,
+   "word": "thousand",
+   "start": 130.875,
+   "end": 131.93
+  },
+  {
+   "line": 10,
+   "section": "verse2",
+   "word_index": 2,
+   "word": "echoes",
+   "start": 131.93,
+   "end": 133.4
+  },
+  {
+   "line": 10,
+   "section": "verse2",
+   "word_index": 3,
+   "word": "of",
+   "start": 133.4,
+   "end": 134.808
+  },
+  {
+   "line": 10,
+   "section": "verse2",
+   "word_index": 4,
+   "word": "her",
+   "start": 134.808,
+   "end": 135.387
+  },
+  {
+   "line": 10,
+   "section": "verse2",
+   "word_index": 5,
+   "word": "name",
+   "start": 135.387,
+   "end": 136.959
+  },
+  {
+   "line": 11,
+   "section": "verse2",
+   "word_index": 0,
+   "word": "Though",
+   "start": 140.34,
+   "end": 140.866
+  },
+  {
+   "line": 11,
+   "section": "verse2",
+   "word_index": 1,
+   "word": "the",
+   "start": 140.866,
+   "end": 141.395
+  },
+  {
+   "line": 11,
+   "section": "verse2",
+   "word_index": 2,
+   "word": "years",
+   "start": 141.395,
+   "end": 142.03
+  },
+  {
+   "line": 11,
+   "section": "verse2",
+   "word_index": 3,
+   "word": "dissolve",
+   "start": 142.03,
+   "end": 144.49
+  },
+  {
+   "line": 11,
+   "section": "verse2",
+   "word_index": 4,
+   "word": "away",
+   "start": 144.49,
+   "end": 147.99
+  },
+  {
+   "line": 12,
+   "section": "verse2",
+   "word_index": 0,
+   "word": "Her",
+   "start": 149.805,
+   "end": 150.062
+  },
+  {
+   "line": 12,
+   "section": "verse2",
+   "word_index": 1,
+   "word": "hologram",
+   "start": 150.062,
+   "end": 152.247
+  },
+  {
+   "line": 12,
+   "section": "verse2",
+   "word_index": 2,
+   "word": "remains",
+   "start": 152.247,
+   "end": 153.96
+  },
+  {
+   "line": 12,
+   "section": "verse2",
+   "word_index": 3,
+   "word": "the",
+   "start": 153.96,
+   "end": 154.36
+  },
+  {
+   "line": 12,
+   "section": "verse2",
+   "word_index": 4,
+   "word": "same",
+   "start": 154.36,
+   "end": 155.646
+  },
+  {
+   "line": 13,
+   "section": "chorus2",
+   "word_index": 0,
+   "word": "A",
+   "start": 158.25,
+   "end": 158.497
+  },
+  {
+   "line": 13,
+   "section": "chorus2",
+   "word_index": 1,
+   "word": "thousand",
+   "start": 158.497,
+   "end": 159.446
+  },
+  {
+   "line": 13,
+   "section": "chorus2",
+   "word_index": 2,
+   "word": "timelines",
+   "start": 159.446,
+   "end": 160.631
+  },
+  {
+   "line": 13,
+   "section": "chorus2",
+   "word_index": 3,
+   "word": "run",
+   "start": 160.631,
+   "end": 161.463
+  },
+  {
+   "line": 14,
+   "section": "chorus2",
+   "word_index": 0,
+   "word": "Mandala",
+   "start": 163.029,
+   "end": 163.861
+  },
+  {
+   "line": 14,
+   "section": "chorus2",
+   "word_index": 1,
+   "word": "scatters",
+   "start": 163.861,
+   "end": 164.652
+  },
+  {
+   "line": 14,
+   "section": "chorus2",
+   "word_index": 2,
+   "word": "every",
+   "start": 164.652,
+   "end": 165.238
+  },
+  {
+   "line": 14,
+   "section": "chorus2",
+   "word_index": 3,
+   "word": "turn",
+   "start": 165.238,
+   "end": 167.22
+  },
+  {
+   "line": 15,
+   "section": "chorus2",
+   "word_index": 0,
+   "word": "Let",
+   "start": 167.527,
+   "end": 167.813
+  },
+  {
+   "line": 15,
+   "section": "chorus2",
+   "word_index": 1,
+   "word": "the",
+   "start": 167.813,
+   "end": 168.004
+  },
+  {
+   "line": 15,
+   "section": "chorus2",
+   "word_index": 2,
+   "word": "colors",
+   "start": 168.004,
+   "end": 168.987
+  },
+  {
+   "line": 15,
+   "section": "chorus2",
+   "word_index": 3,
+   "word": "come",
+   "start": 168.987,
+   "end": 169.634
+  },
+  {
+   "line": 15,
+   "section": "chorus2",
+   "word_index": 4,
+   "word": "undone",
+   "start": 169.634,
+   "end": 172.508
+  },
+  {
+   "line": 16,
+   "section": "chorus2",
+   "word_index": 0,
+   "word": "Manuscripts",
+   "start": 174.12,
+   "end": 175.31
+  },
+  {
+   "line": 16,
+   "section": "chorus2",
+   "word_index": 1,
+   "word": "don't",
+   "start": 175.31,
+   "end": 175.72
+  },
+  {
+   "line": 16,
+   "section": "chorus2",
+   "word_index": 2,
+   "word": "burn",
+   "start": 175.93,
+   "end": 176.56
+  },
+  {
+   "line": 17,
+   "section": "outro",
+   "word_index": 0,
+   "word": "The",
+   "start": 183.35,
+   "end": 183.713
+  },
+  {
+   "line": 17,
+   "section": "outro",
+   "word_index": 1,
+   "word": "river",
+   "start": 183.713,
+   "end": 184.272
+  },
+  {
+   "line": 17,
+   "section": "outro",
+   "word_index": 2,
+   "word": "takes",
+   "start": 184.272,
+   "end": 184.716
+  },
+  {
+   "line": 17,
+   "section": "outro",
+   "word_index": 3,
+   "word": "a",
+   "start": 184.716,
+   "end": 184.919
+  },
+  {
+   "line": 17,
+   "section": "outro",
+   "word_index": 4,
+   "word": "different",
+   "start": 184.919,
+   "end": 185.791
+  },
+  {
+   "line": 17,
+   "section": "outro",
+   "word_index": 5,
+   "word": "track",
+   "start": 185.791,
+   "end": 186.92
+  },
+  {
+   "line": 18,
+   "section": "outro",
+   "word_index": 0,
+   "word": "Never",
+   "start": 190.906,
+   "end": 193.105
+  },
+  {
+   "line": 18,
+   "section": "outro",
+   "word_index": 1,
+   "word": "travels",
+   "start": 193.105,
+   "end": 194.385
+  },
+  {
+   "line": 18,
+   "section": "outro",
+   "word_index": 2,
+   "word": "back",
+   "start": 194.385,
+   "end": 194.95
+  }
+ ]
+}

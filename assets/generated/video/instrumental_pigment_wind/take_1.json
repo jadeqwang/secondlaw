@@ -1,0 +1,37 @@
+{
+ "shot": "instrumental_pigment_wind",
+ "take": 1,
+ "job": "secondlaw/instrumental_pigment_wind-f31fc641ef",
+ "model": "bytedance/seedance-2.0",
+ "res": "1080p",
+ "duration": 10,
+ "est_usd": 3.7,
+ "est_basis": "10s x 0.37 (@1080p non-video input (per second))",
+ "state": "done",
+ "submitted": 1795844464.8884897,
+ "spec": "assets/generated/video/instrumental_pigment_wind/take_1.spec.json",
+ "notes": "round1 1080p first+last",
+ "prompt": "Mineral pigment grains on a warm black ground (#0A0908), visible granular sand texture, ground lapis (#26619C), cinnabar (#D2412F), malachite (#1F7A5A) and ochre (#C8902E) pigment, touches of gold leaf (#D4AF37), thin glowing pale-gold (#F3E3B0) and cool-white (#E8F1FF) light linework like hologram outlines or the linework of an astronomical survey plate, matte surfaces, analog film grain, calm, quiet, high detail. A steady gentle wind blows from left to right. The dense gust of coloured mineral pigment grains streams slowly to the right and drifts out of the right edge of the frame; the stream gradually thins until only a sparse drift of a few grains remains, travelling left to right along faint thin pale-gold and cool-white light threads. Grains only ever move rightward, never back. The dark board at the bottom sinks into darkness. Camera static or a very slow drift. No people, no faces, no hands, no text, no letters or numbers, no symmetric or radial layout, no mandala. Everything moves forward only, never reverses. Slow, calm, quiet motion. Avoid: glossy, plastic, lens flare, bokeh, nebula, galaxy, space imagery, anime, cartoon, text, letters, numbers, watermark, logo, faces, people, hands, mandala structure, symmetric radial pattern, soft digital blur, oversaturated neon.",
+ "first_frame": "assets/generated/keyframes/instrumental_pigment_wind/instrumental_pigment_wind__v1.png",
+ "last_frame": "assets/generated/keyframes/instrumental_pigment_wind/instrumental_pigment_wind__end.png",
+ "reference_images": [],
+ "reference_audio": null,
+ "file": "assets/generated/video/instrumental_pigment_wind/take_1.mp4",
+ "raw_file": "assets/generated/video/_relay/instrumental_pigment_wind_f31fc641ef.mp4",
+ "probe": {
+  "duration": 10.042,
+  "bytes": 16027377,
+  "streams": [
+   {
+    "codec_type": "video",
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "frames": 241
+   }
+  ]
+ },
+ "gen_secs": 280.7,
+ "latency_secs": 422.8
+}

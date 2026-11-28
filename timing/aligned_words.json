@@ -1,0 +1,430 @@
+{
+ "source": "reconciled: Suno alignment + wav2vec2-CTC (MMS_FA) + stable-ts(large-v3), disagreements >80 ms resolved on vocal-stem evidence (timing/acoustics.py, raw/reconcile_log.json)",
+ "words": [
+  {
+   "word": "You",
+   "start": 25.03,
+   "end": 25.25
+  },
+  {
+   "word": "told",
+   "start": 25.25,
+   "end": 25.707
+  },
+  {
+   "word": "me",
+   "start": 25.707,
+   "end": 26.367
+  },
+  {
+   "word": "even",
+   "start": 26.367,
+   "end": 27.207
+  },
+  {
+   "word": "the",
+   "start": 27.207,
+   "end": 27.753
+  },
+  {
+   "word": "darkest",
+   "start": 27.753,
+   "end": 29.82
+  },
+  {
+   "word": "star",
+   "start": 29.82,
+   "end": 30.75
+  },
+  {
+   "word": "Remembers",
+   "start": 34.68,
+   "end": 35.993
+  },
+  {
+   "word": "every",
+   "start": 35.993,
+   "end": 37.09
+  },
+  {
+   "word": "single",
+   "start": 37.09,
+   "end": 39.355
+  },
+  {
+   "word": "trace",
+   "start": 39.355,
+   "end": 40.209
+  },
+  {
+   "word": "Written",
+   "start": 44.47,
+   "end": 45.479
+  },
+  {
+   "word": "in",
+   "start": 45.479,
+   "end": 46.062
+  },
+  {
+   "word": "a",
+   "start": 46.062,
+   "end": 46.94
+  },
+  {
+   "word": "veil",
+   "start": 46.94,
+   "end": 48.482
+  },
+  {
+   "word": "of",
+   "start": 48.482,
+   "end": 49.031
+  },
+  {
+   "word": "light",
+   "start": 49.031,
+   "end": 52.181
+  },
+  {
+   "word": "Nothing",
+   "start": 54.03,
+   "end": 55.009
+  },
+  {
+   "word": "time",
+   "start": 55.009,
+   "end": 55.662
+  },
+  {
+   "word": "can",
+   "start": 55.662,
+   "end": 56.313
+  },
+  {
+   "word": "quite",
+   "start": 56.313,
+   "end": 58.175
+  },
+  {
+   "word": "erase",
+   "start": 58.175,
+   "end": 59.285
+  },
+  {
+   "word": "A",
+   "start": 62.29,
+   "end": 62.506
+  },
+  {
+   "word": "thousand",
+   "start": 62.506,
+   "end": 63.457
+  },
+  {
+   "word": "timelines",
+   "start": 63.457,
+   "end": 64.649
+  },
+  {
+   "word": "run",
+   "start": 64.649,
+   "end": 65.332
+  },
+  {
+   "word": "Mandala",
+   "start": 67.037,
+   "end": 67.87
+  },
+  {
+   "word": "scatters",
+   "start": 67.87,
+   "end": 68.669
+  },
+  {
+   "word": "every",
+   "start": 68.669,
+   "end": 69.398
+  },
+  {
+   "word": "turn",
+   "start": 69.398,
+   "end": 71.228
+  },
+  {
+   "word": "Let",
+   "start": 71.532,
+   "end": 71.807
+  },
+  {
+   "word": "the",
+   "start": 71.807,
+   "end": 72.028
+  },
+  {
+   "word": "colors",
+   "start": 72.028,
+   "end": 72.989
+  },
+  {
+   "word": "come",
+   "start": 72.989,
+   "end": 73.668
+  },
+  {
+   "word": "undone",
+   "start": 73.668,
+   "end": 77.424
+  },
+  {
+   "word": "Manuscripts",
+   "start": 78.131,
+   "end": 79.346
+  },
+  {
+   "word": "don't",
+   "start": 79.346,
+   "end": 79.729
+  },
+  {
+   "word": "burn",
+   "start": 79.937,
+   "end": 80.617
+  },
+  {
+   "word": "A",
+   "start": 121.02,
+   "end": 121.203
+  },
+  {
+   "word": "woman's",
+   "start": 121.203,
+   "end": 122.202
+  },
+  {
+   "word": "ghost",
+   "start": 122.202,
+   "end": 123.245
+  },
+  {
+   "word": "in",
+   "start": 123.245,
+   "end": 123.866
+  },
+  {
+   "word": "every",
+   "start": 123.866,
+   "end": 125.55
+  },
+  {
+   "word": "cell",
+   "start": 125.55,
+   "end": 126.552
+  },
+  {
+   "word": "A",
+   "start": 130.62,
+   "end": 130.875
+  },
+  {
+   "word": "thousand",
+   "start": 130.875,
+   "end": 131.93
+  },
+  {
+   "word": "echoes",
+   "start": 131.93,
+   "end": 133.4
+  },
+  {
+   "word": "of",
+   "start": 133.4,
+   "end": 134.808
+  },
+  {
+   "word": "her",
+   "start": 134.808,
+   "end": 135.387
+  },
+  {
+   "word": "name",
+   "start": 135.387,
+   "end": 136.959
+  },
+  {
+   "word": "Though",
+   "start": 140.34,
+   "end": 140.866
+  },
+  {
+   "word": "the",
+   "start": 140.866,
+   "end": 141.395
+  },
+  {
+   "word": "years",
+   "start": 141.395,
+   "end": 142.052
+  },
+  {
+   "word": "dissolve",
+   "start": 142.052,
+   "end": 145.018
+  },
+  {
+   "word": "away",
+   "start": 145.018,
+   "end": 147.994
+  },
+  {
+   "word": "Her",
+   "start": 149.805,
+   "end": 150.062
+  },
+  {
+   "word": "hologram",
+   "start": 150.062,
+   "end": 152.247
+  },
+  {
+   "word": "remains",
+   "start": 152.247,
+   "end": 153.96
+  },
+  {
+   "word": "the",
+   "start": 153.96,
+   "end": 154.36
+  },
+  {
+   "word": "same",
+   "start": 154.36,
+   "end": 155.646
+  },
+  {
+   "word": "A",
+   "start": 158.25,
+   "end": 158.497
+  },
+  {
+   "word": "thousand",
+   "start": 158.497,
+   "end": 159.446
+  },
+  {
+   "word": "timelines",
+   "start": 159.446,
+   "end": 160.631
+  },
+  {
+   "word": "run",
+   "start": 160.631,
+   "end": 161.463
+  },
+  {
+   "word": "Mandala",
+   "start": 163.029,
+   "end": 163.861
+  },
+  {
+   "word": "scatters",
+   "start": 163.861,
+   "end": 164.652
+  },
+  {
+   "word": "every",
+   "start": 164.652,
+   "end": 165.238
+  },
+  {
+   "word": "turn",
+   "start": 165.238,
+   "end": 167.22
+  },
+  {
+   "word": "Let",
+   "start": 167.527,
+   "end": 167.813
+  },
+  {
+   "word": "the",
+   "start": 167.813,
+   "end": 168.004
+  },
+  {
+   "word": "colors",
+   "start": 168.004,
+   "end": 168.987
+  },
+  {
+   "word": "come",
+   "start": 168.987,
+   "end": 169.634
+  },
+  {
+   "word": "undone",
+   "start": 169.634,
+   "end": 172.508
+  },
+  {
+   "word": "Manuscripts",
+   "start": 174.12,
+   "end": 175.329
+  },
+  {
+   "word": "don't",
+   "start": 175.329,
+   "end": 175.631
+  },
+  {
+   "word": "burn",
+   "start": 175.916,
+   "end": 176.559
+  },
+  {
+   "word": "The",
+   "start": 183.35,
+   "end": 183.713
+  },
+  {
+   "word": "river",
+   "start": 183.713,
+   "end": 184.272
+  },
+  {
+   "word": "takes",
+   "start": 184.272,
+   "end": 184.716
+  },
+  {
+   "word": "a",
+   "start": 184.716,
+   "end": 184.919
+  },
+  {
+   "word": "different",
+   "start": 184.919,
+   "end": 185.791
+  },
+  {
+   "word": "track",
+   "start": 185.791,
+   "end": 187.135
+  },
+  {
+   "word": "Never",
+   "start": 190.906,
+   "end": 193.105
+  },
+  {
+   "word": "travels",
+   "start": 193.105,
+   "end": 194.385
+  },
+  {
+   "word": "back",
+   "start": 194.385,
+   "end": 194.698
+  }
+ ]
+}

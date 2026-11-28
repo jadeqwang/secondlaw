@@ -1,0 +1,714 @@
+{
+ "model": "large-v3",
+ "method": "stable-ts model.align per line, Suno-seeded windows",
+ "lines": [
+  {
+   "line": 1,
+   "section": "verse1",
+   "text": "You told me even the darkest star",
+   "window": [
+    23.851,
+    31.437
+   ],
+   "words": [
+    {
+     "word": "You",
+     "start": 23.891,
+     "end": 25.131,
+     "prob": 0.803
+    },
+    {
+     "word": "told",
+     "start": 25.271,
+     "end": 25.491,
+     "prob": 0.978
+    },
+    {
+     "word": "me",
+     "start": 25.491,
+     "end": 25.791,
+     "prob": 0.999
+    },
+    {
+     "word": "even",
+     "start": 25.791,
+     "end": 26.771,
+     "prob": 0.84
+    },
+    {
+     "word": "the",
+     "start": 26.771,
+     "end": 27.231,
+     "prob": 0.998
+    },
+    {
+     "word": "darkest",
+     "start": 27.231,
+     "end": 29.291,
+     "prob": 0.997
+    },
+    {
+     "word": "star",
+     "start": 29.291,
+     "end": 30.111,
+     "prob": 0.762
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "section": "verse1",
+   "text": "Remembers every single trace",
+   "window": [
+    33.718,
+    41.095
+   ],
+   "words": [
+    {
+     "word": "Remembers",
+     "start": 34.418,
+     "end": 35.618,
+     "prob": 0.749
+    },
+    {
+     "word": "every",
+     "start": 35.618,
+     "end": 36.458,
+     "prob": 0.994
+    },
+    {
+     "word": "single",
+     "start": 36.458,
+     "end": 37.638,
+     "prob": 0.993
+    },
+    {
+     "word": "trace",
+     "start": 37.638,
+     "end": 39.758,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "section": "verse1",
+   "text": "Written in a veil of light",
+   "window": [
+    43.306,
+    50.81
+   ],
+   "words": [
+    {
+     "word": "Written",
+     "start": 44.346,
+     "end": 45.266,
+     "prob": 0.931
+    },
+    {
+     "word": "in",
+     "start": 45.266,
+     "end": 46.006,
+     "prob": 0.988
+    },
+    {
+     "word": "a",
+     "start": 46.006,
+     "end": 46.126,
+     "prob": 0.981
+    },
+    {
+     "word": "veil",
+     "start": 46.126,
+     "end": 47.126,
+     "prob": 0.94
+    },
+    {
+     "word": "of",
+     "start": 47.126,
+     "end": 48.706,
+     "prob": 0.997
+    },
+    {
+     "word": "light",
+     "start": 48.706,
+     "end": 49.266,
+     "prob": 0.137
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "section": "verse1",
+   "text": "Nothing time can quite erase",
+   "window": [
+    52.949,
+    60.318
+   ],
+   "words": [
+    {
+     "word": "Nothing",
+     "start": 53.369,
+     "end": 54.349,
+     "prob": 0.472
+    },
+    {
+     "word": "time",
+     "start": 54.349,
+     "end": 55.109,
+     "prob": 0.986
+    },
+    {
+     "word": "can",
+     "start": 55.109,
+     "end": 55.769,
+     "prob": 0.996
+    },
+    {
+     "word": "quite",
+     "start": 55.769,
+     "end": 56.769,
+     "prob": 0.851
+    },
+    {
+     "word": "erase",
+     "start": 56.769,
+     "end": 58.229,
+     "prob": 0.992
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "section": "chorus1",
+   "text": "A thousand timelines run",
+   "window": [
+    61.132,
+    66.094
+   ],
+   "words": [
+    {
+     "word": "A",
+     "start": 61.132,
+     "end": 62.492,
+     "prob": 0.571
+    },
+    {
+     "word": "thousand",
+     "start": 62.572,
+     "end": 63.072,
+     "prob": 0.983
+    },
+    {
+     "word": "timelines",
+     "start": 63.072,
+     "end": 64.032,
+     "prob": 0.972
+    },
+    {
+     "word": "run",
+     "start": 64.032,
+     "end": 64.692,
+     "prob": 0.73
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "section": "chorus1",
+   "text": "Mandala scatters every turn",
+   "window": [
+    66.094,
+    70.706
+   ],
+   "words": [
+    {
+     "word": "Mandala",
+     "start": 66.754,
+     "end": 67.614,
+     "prob": 0.672
+    },
+    {
+     "word": "scatters",
+     "start": 67.614,
+     "end": 68.594,
+     "prob": 0.995
+    },
+    {
+     "word": "every",
+     "start": 68.594,
+     "end": 68.914,
+     "prob": 0.973
+    },
+    {
+     "word": "turn",
+     "start": 68.914,
+     "end": 69.294,
+     "prob": 0.604
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "section": "chorus1",
+   "text": "Let the colors come undone",
+   "window": [
+    70.706,
+    75.872
+   ],
+   "words": [
+    {
+     "word": "Let",
+     "start": 70.706,
+     "end": 71.646,
+     "prob": 0.339
+    },
+    {
+     "word": "the",
+     "start": 71.646,
+     "end": 71.866,
+     "prob": 0.996
+    },
+    {
+     "word": "colors",
+     "start": 71.866,
+     "end": 72.546,
+     "prob": 0.596
+    },
+    {
+     "word": "come",
+     "start": 72.546,
+     "end": 73.166,
+     "prob": 0.991
+    },
+    {
+     "word": "undone",
+     "start": 73.166,
+     "end": 74.466,
+     "prob": 0.997
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "section": "chorus1",
+   "text": "Manuscripts don't burn",
+   "window": [
+    76.948,
+    81.451
+   ],
+   "words": [
+    {
+     "word": "Manuscripts",
+     "start": 77.588,
+     "end": 79.188,
+     "prob": 0.891
+    },
+    {
+     "word": "don't",
+     "start": 79.188,
+     "end": 79.828,
+     "prob": 0.972
+    },
+    {
+     "word": "burn",
+     "start": 79.828,
+     "end": 80.028,
+     "prob": 0.997
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "section": "verse2",
+   "text": "A woman's ghost in every cell",
+   "window": [
+    119.841,
+    127.57
+   ],
+   "words": [
+    {
+     "word": "A",
+     "start": 121.101,
+     "end": 121.201,
+     "prob": 0.792
+    },
+    {
+     "word": "woman's",
+     "start": 121.201,
+     "end": 121.941,
+     "prob": 0.936
+    },
+    {
+     "word": "ghost",
+     "start": 121.941,
+     "end": 122.541,
+     "prob": 0.993
+    },
+    {
+     "word": "in",
+     "start": 122.541,
+     "end": 123.441,
+     "prob": 0.984
+    },
+    {
+     "word": "every",
+     "start": 123.441,
+     "end": 124.161,
+     "prob": 0.996
+    },
+    {
+     "word": "cell",
+     "start": 124.161,
+     "end": 126.011,
+     "prob": 0.997
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "section": "verse2",
+   "text": "A thousand echoes of her name",
+   "window": [
+    129.458,
+    137.134
+   ],
+   "words": [
+    {
+     "word": "A",
+     "start": 129.458,
+     "end": 130.858,
+     "prob": 0.793
+    },
+    {
+     "word": "thousand",
+     "start": 130.938,
+     "end": 131.338,
+     "prob": 0.989
+    },
+    {
+     "word": "echoes",
+     "start": 131.338,
+     "end": 132.458,
+     "prob": 0.953
+    },
+    {
+     "word": "of",
+     "start": 132.458,
+     "end": 133.518,
+     "prob": 0.99
+    },
+    {
+     "word": "her",
+     "start": 133.518,
+     "end": 134.898,
+     "prob": 0.977
+    },
+    {
+     "word": "name",
+     "start": 134.898,
+     "end": 135.598,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "section": "verse2",
+   "text": "Though the years dissolve away",
+   "window": [
+    139.286,
+    146.742
+   ],
+   "words": [
+    {
+     "word": "Though",
+     "start": 140.506,
+     "end": 140.666,
+     "prob": 0.239
+    },
+    {
+     "word": "the",
+     "start": 140.666,
+     "end": 140.926,
+     "prob": 0.993
+    },
+    {
+     "word": "years",
+     "start": 140.926,
+     "end": 141.646,
+     "prob": 0.999
+    },
+    {
+     "word": "dissolve",
+     "start": 141.646,
+     "end": 143.166,
+     "prob": 0.972
+    },
+    {
+     "word": "away",
+     "start": 143.166,
+     "end": 144.966,
+     "prob": 0.997
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "section": "verse2",
+   "text": "Her hologram remains the same",
+   "window": [
+    148.604,
+    156.351
+   ],
+   "words": [
+    {
+     "word": "Her",
+     "start": 148.684,
+     "end": 149.944,
+     "prob": 0.752
+    },
+    {
+     "word": "hologram",
+     "start": 149.944,
+     "end": 151.204,
+     "prob": 0.991
+    },
+    {
+     "word": "remains",
+     "start": 151.204,
+     "end": 152.644,
+     "prob": 0.951
+    },
+    {
+     "word": "the",
+     "start": 153.964,
+     "end": 154.064,
+     "prob": 0.974
+    },
+    {
+     "word": "same",
+     "start": 154.064,
+     "end": 154.824,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "section": "chorus2",
+   "text": "A thousand timelines run",
+   "window": [
+    157.078,
+    162.111
+   ],
+   "words": [
+    {
+     "word": "A",
+     "start": 158.218,
+     "end": 158.558,
+     "prob": 0.783
+    },
+    {
+     "word": "thousand",
+     "start": 158.578,
+     "end": 158.978,
+     "prob": 0.975
+    },
+    {
+     "word": "timelines",
+     "start": 158.978,
+     "end": 159.878,
+     "prob": 0.954
+    },
+    {
+     "word": "run",
+     "start": 159.878,
+     "end": 160.678,
+     "prob": 0.985
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "section": "chorus2",
+   "text": "Mandala scatters every turn",
+   "window": [
+    162.111,
+    166.721
+   ],
+   "words": [
+    {
+     "word": "Mandala",
+     "start": 162.991,
+     "end": 163.591,
+     "prob": 0.537
+    },
+    {
+     "word": "scatters",
+     "start": 163.591,
+     "end": 164.571,
+     "prob": 0.991
+    },
+    {
+     "word": "every",
+     "start": 164.571,
+     "end": 164.891,
+     "prob": 0.969
+    },
+    {
+     "word": "turn",
+     "start": 164.891,
+     "end": 165.271,
+     "prob": 0.658
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "section": "chorus2",
+   "text": "Let the colors come undone",
+   "window": [
+    166.721,
+    171.895
+   ],
+   "words": [
+    {
+     "word": "Let",
+     "start": 166.721,
+     "end": 167.601,
+     "prob": 0.662
+    },
+    {
+     "word": "the",
+     "start": 167.601,
+     "end": 167.821,
+     "prob": 0.996
+    },
+    {
+     "word": "colors",
+     "start": 167.821,
+     "end": 168.621,
+     "prob": 0.761
+    },
+    {
+     "word": "come",
+     "start": 168.621,
+     "end": 169.161,
+     "prob": 0.995
+    },
+    {
+     "word": "undone",
+     "start": 169.161,
+     "end": 170.421,
+     "prob": 0.861
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "section": "chorus2",
+   "text": "Manuscripts don't burn",
+   "window": [
+    172.949,
+    177.437
+   ],
+   "words": [
+    {
+     "word": "Manuscripts",
+     "start": 173.669,
+     "end": 175.169,
+     "prob": 0.563
+    },
+    {
+     "word": "don't",
+     "start": 175.169,
+     "end": 175.769,
+     "prob": 0.976
+    },
+    {
+     "word": "burn",
+     "start": 175.769,
+     "end": 176.009,
+     "prob": 0.998
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "section": "outro",
+   "text": "The river takes a different track",
+   "window": [
+    182.249,
+    187.492
+   ],
+   "words": [
+    {
+     "word": "The",
+     "start": 183.109,
+     "end": 183.529,
+     "prob": 0.755
+    },
+    {
+     "word": "river",
+     "start": 183.529,
+     "end": 183.849,
+     "prob": 0.989
+    },
+    {
+     "word": "takes",
+     "start": 183.849,
+     "end": 184.349,
+     "prob": 0.994
+    },
+    {
+     "word": "a",
+     "start": 184.349,
+     "end": 184.689,
+     "prob": 0.996
+    },
+    {
+     "word": "different",
+     "start": 184.689,
+     "end": 185.289,
+     "prob": 0.999
+    },
+    {
+     "word": "track",
+     "start": 185.289,
+     "end": 186.089,
+     "prob": 0.91
+    }
+   ]
+  },
+  {
+   "line": 18,
+   "section": "outro",
+   "text": "Never travels back",
+   "window": [
+    189.715,
+    196.266
+   ],
+   "words": [
+    {
+     "word": "Never",
+     "start": 189.715,
+     "end": 191.995,
+     "prob": 0.499
+    },
+    {
+     "word": "travels",
+     "start": 191.995,
+     "end": 193.375,
+     "prob": 0.948
+    },
+    {
+     "word": "back",
+     "start": 193.375,
+     "end": 194.315,
+     "prob": 0.888
+    }
+   ]
+  }
+ ]
+}

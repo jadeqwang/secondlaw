@@ -1,0 +1,713 @@
+{
+ "model": "torchaudio MMS_FA (wav2vec2 CTC)",
+ "lines": [
+  {
+   "line": 1,
+   "section": "verse1",
+   "text": "You told me even the darkest star",
+   "window": [
+    23.851,
+    31.437
+   ],
+   "words": [
+    {
+     "word": "You",
+     "start": 25.072,
+     "end": 25.152,
+     "score": 0.164
+    },
+    {
+     "word": "told",
+     "start": 25.272,
+     "end": 25.632,
+     "score": 0.117
+    },
+    {
+     "word": "me",
+     "start": 25.712,
+     "end": 25.853,
+     "score": 0.541
+    },
+    {
+     "word": "even",
+     "start": 26.393,
+     "end": 27.094,
+     "score": 0.236
+    },
+    {
+     "word": "the",
+     "start": 27.194,
+     "end": 27.334,
+     "score": 0.025
+    },
+    {
+     "word": "darkest",
+     "start": 27.734,
+     "end": 29.856,
+     "score": 0.482
+    },
+    {
+     "word": "star",
+     "start": 29.856,
+     "end": 30.596,
+     "score": 0.422
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "section": "verse1",
+   "text": "Remembers every single trace",
+   "window": [
+    33.718,
+    41.095
+   ],
+   "words": [
+    {
+     "word": "Remembers",
+     "start": 34.68,
+     "end": 35.883,
+     "score": 0.81
+    },
+    {
+     "word": "every",
+     "start": 36.023,
+     "end": 36.765,
+     "score": 0.289
+    },
+    {
+     "word": "single",
+     "start": 37.366,
+     "end": 39.03,
+     "score": 0.443
+    },
+    {
+     "word": "trace",
+     "start": 39.351,
+     "end": 40.634,
+     "score": 0.606
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "section": "verse1",
+   "text": "Written in a veil of light",
+   "window": [
+    43.306,
+    50.81
+   ],
+   "words": [
+    {
+     "word": "Written",
+     "start": 44.57,
+     "end": 45.473,
+     "score": 0.19
+    },
+    {
+     "word": "in",
+     "start": 45.613,
+     "end": 46.055,
+     "score": 0.529
+    },
+    {
+     "word": "a",
+     "start": 46.175,
+     "end": 46.195,
+     "score": 0.118
+    },
+    {
+     "word": "veil",
+     "start": 46.978,
+     "end": 48.483,
+     "score": 0.465
+    },
+    {
+     "word": "of",
+     "start": 48.603,
+     "end": 48.884,
+     "score": 0.078
+    },
+    {
+     "word": "light",
+     "start": 49.064,
+     "end": 50.75,
+     "score": 0.158
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "section": "verse1",
+   "text": "Nothing time can quite erase",
+   "window": [
+    52.949,
+    60.318
+   ],
+   "words": [
+    {
+     "word": "Nothing",
+     "start": 54.09,
+     "end": 54.871,
+     "score": 0.331
+    },
+    {
+     "word": "time",
+     "start": 55.032,
+     "end": 55.532,
+     "score": 0.087
+    },
+    {
+     "word": "can",
+     "start": 55.632,
+     "end": 55.993,
+     "score": 0.492
+    },
+    {
+     "word": "quite",
+     "start": 56.313,
+     "end": 57.695,
+     "score": 0.463
+    },
+    {
+     "word": "erase",
+     "start": 58.175,
+     "end": 59.697,
+     "score": 0.536
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "section": "chorus1",
+   "text": "A thousand timelines run",
+   "window": [
+    61.132,
+    66.094
+   ],
+   "words": [
+    {
+     "word": "A",
+     "start": 62.317,
+     "end": 62.337,
+     "score": 0.003
+    },
+    {
+     "word": "thousand",
+     "start": 62.518,
+     "end": 63.382,
+     "score": 0.356
+    },
+    {
+     "word": "timelines",
+     "start": 63.442,
+     "end": 64.547,
+     "score": 0.858
+    },
+    {
+     "word": "run",
+     "start": 64.668,
+     "end": 65.311,
+     "score": 0.203
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "section": "chorus1",
+   "text": "Mandala scatters every turn",
+   "window": [
+    66.094,
+    70.706
+   ],
+   "words": [
+    {
+     "word": "Mandala",
+     "start": 67.037,
+     "end": 67.759,
+     "score": 0.653
+    },
+    {
+     "word": "scatters",
+     "start": 67.839,
+     "end": 68.561,
+     "score": 0.714
+    },
+    {
+     "word": "every",
+     "start": 68.701,
+     "end": 69.062,
+     "score": 0.833
+    },
+    {
+     "word": "turn",
+     "start": 69.403,
+     "end": 70.546,
+     "score": 0.184
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "section": "chorus1",
+   "text": "Let the colors come undone",
+   "window": [
+    70.706,
+    75.872
+   ],
+   "words": [
+    {
+     "word": "Let",
+     "start": 71.507,
+     "end": 71.767,
+     "score": 0.073
+    },
+    {
+     "word": "the",
+     "start": 71.807,
+     "end": 71.927,
+     "score": 0.254
+    },
+    {
+     "word": "colors",
+     "start": 72.028,
+     "end": 72.869,
+     "score": 0.193
+    },
+    {
+     "word": "come",
+     "start": 72.989,
+     "end": 73.77,
+     "score": 0.254
+    },
+    {
+     "word": "undone",
+     "start": 73.87,
+     "end": 75.371,
+     "score": 0.155
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "section": "chorus1",
+   "text": "Manuscripts don't burn",
+   "window": [
+    76.948,
+    81.451
+   ],
+   "words": [
+    {
+     "word": "Manuscripts",
+     "start": 78.114,
+     "end": 79.179,
+     "score": 0.606
+    },
+    {
+     "word": "don't",
+     "start": 79.34,
+     "end": 79.843,
+     "score": 0.298
+    },
+    {
+     "word": "burn",
+     "start": 79.943,
+     "end": 80.466,
+     "score": 0.174
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "section": "verse2",
+   "text": "A woman's ghost in every cell",
+   "window": [
+    119.841,
+    127.57
+   ],
+   "words": [
+    {
+     "word": "A",
+     "start": 121.062,
+     "end": 121.082,
+     "score": 0.07
+    },
+    {
+     "word": "woman's",
+     "start": 121.203,
+     "end": 122.044,
+     "score": 0.762
+    },
+    {
+     "word": "ghost",
+     "start": 122.224,
+     "end": 123.125,
+     "score": 0.534
+    },
+    {
+     "word": "in",
+     "start": 123.245,
+     "end": 123.706,
+     "score": 0.558
+    },
+    {
+     "word": "every",
+     "start": 123.866,
+     "end": 125.407,
+     "score": 0.27
+    },
+    {
+     "word": "cell",
+     "start": 125.828,
+     "end": 126.629,
+     "score": 0.086
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "section": "verse2",
+   "text": "A thousand echoes of her name",
+   "window": [
+    129.458,
+    137.134
+   ],
+   "words": [
+    {
+     "word": "A",
+     "start": 130.661,
+     "end": 130.681,
+     "score": 0.368
+    },
+    {
+     "word": "thousand",
+     "start": 130.901,
+     "end": 131.883,
+     "score": 0.513
+    },
+    {
+     "word": "echoes",
+     "start": 132.003,
+     "end": 133.306,
+     "score": 0.476
+    },
+    {
+     "word": "of",
+     "start": 133.486,
+     "end": 134.428,
+     "score": 0.924
+    },
+    {
+     "word": "her",
+     "start": 134.829,
+     "end": 135.15,
+     "score": 0.951
+    },
+    {
+     "word": "name",
+     "start": 135.41,
+     "end": 136.713,
+     "score": 0.749
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "section": "verse2",
+   "text": "Though the years dissolve away",
+   "window": [
+    139.286,
+    146.742
+   ],
+   "words": [
+    {
+     "word": "Though",
+     "start": 140.489,
+     "end": 140.829,
+     "score": 0.14
+    },
+    {
+     "word": "the",
+     "start": 140.849,
+     "end": 140.99,
+     "score": 0.357
+    },
+    {
+     "word": "years",
+     "start": 141.411,
+     "end": 141.912,
+     "score": 0.253
+    },
+    {
+     "word": "dissolve",
+     "start": 142.052,
+     "end": 144.597,
+     "score": 0.398
+    },
+    {
+     "word": "away",
+     "start": 145.018,
+     "end": 145.72,
+     "score": 0.201
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "section": "verse2",
+   "text": "Her hologram remains the same",
+   "window": [
+    148.604,
+    156.351
+   ],
+   "words": [
+    {
+     "word": "Her",
+     "start": 149.805,
+     "end": 149.985,
+     "score": 0.024
+    },
+    {
+     "word": "hologram",
+     "start": 150.065,
+     "end": 151.807,
+     "score": 0.554
+    },
+    {
+     "word": "remains",
+     "start": 152.247,
+     "end": 153.548,
+     "score": 0.986
+    },
+    {
+     "word": "the",
+     "start": 154.009,
+     "end": 154.189,
+     "score": 0.952
+    },
+    {
+     "word": "same",
+     "start": 154.609,
+     "end": 155.49,
+     "score": 0.932
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "section": "chorus2",
+   "text": "A thousand timelines run",
+   "window": [
+    157.078,
+    162.111
+   ],
+   "words": [
+    {
+     "word": "A",
+     "start": 158.281,
+     "end": 158.301,
+     "score": 0.066
+    },
+    {
+     "word": "thousand",
+     "start": 158.502,
+     "end": 159.324,
+     "score": 0.434
+    },
+    {
+     "word": "timelines",
+     "start": 159.424,
+     "end": 160.507,
+     "score": 0.867
+    },
+    {
+     "word": "run",
+     "start": 160.647,
+     "end": 161.128,
+     "score": 0.689
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "section": "chorus2",
+   "text": "Mandala scatters every turn",
+   "window": [
+    162.111,
+    166.721
+   ],
+   "words": [
+    {
+     "word": "Mandala",
+     "start": 163.013,
+     "end": 163.714,
+     "score": 0.669
+    },
+    {
+     "word": "scatters",
+     "start": 163.835,
+     "end": 164.556,
+     "score": 0.441
+    },
+    {
+     "word": "every",
+     "start": 164.677,
+     "end": 165.057,
+     "score": 0.154
+    },
+    {
+     "word": "turn",
+     "start": 165.238,
+     "end": 166.621,
+     "score": 0.104
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "section": "chorus2",
+   "text": "Let the colors come undone",
+   "window": [
+    166.721,
+    171.895
+   ],
+   "words": [
+    {
+     "word": "Let",
+     "start": 167.523,
+     "end": 167.724,
+     "score": 0.044
+    },
+    {
+     "word": "the",
+     "start": 167.784,
+     "end": 167.904,
+     "score": 0.121
+    },
+    {
+     "word": "colors",
+     "start": 168.004,
+     "end": 168.847,
+     "score": 0.258
+    },
+    {
+     "word": "come",
+     "start": 168.987,
+     "end": 169.749,
+     "score": 0.388
+    },
+    {
+     "word": "undone",
+     "start": 169.91,
+     "end": 171.895,
+     "score": 0.166
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "section": "chorus2",
+   "text": "Manuscripts don't burn",
+   "window": [
+    172.949,
+    177.437
+   ],
+   "words": [
+    {
+     "word": "Manuscripts",
+     "start": 174.091,
+     "end": 175.153,
+     "score": 0.667
+    },
+    {
+     "word": "don't",
+     "start": 175.313,
+     "end": 175.734,
+     "score": 0.31
+    },
+    {
+     "word": "burn",
+     "start": 175.914,
+     "end": 176.375,
+     "score": 0.304
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "section": "outro",
+   "text": "The river takes a different track",
+   "window": [
+    182.249,
+    187.492
+   ],
+   "words": [
+    {
+     "word": "The",
+     "start": 183.394,
+     "end": 183.535,
+     "score": 0.304
+    },
+    {
+     "word": "river",
+     "start": 183.715,
+     "end": 184.137,
+     "score": 0.587
+    },
+    {
+     "word": "takes",
+     "start": 184.298,
+     "end": 184.619,
+     "score": 0.374
+    },
+    {
+     "word": "a",
+     "start": 184.72,
+     "end": 184.74,
+     "score": 0.161
+    },
+    {
+     "word": "different",
+     "start": 184.881,
+     "end": 185.684,
+     "score": 0.489
+    },
+    {
+     "word": "track",
+     "start": 185.805,
+     "end": 187.452,
+     "score": 0.444
+    }
+   ]
+  },
+  {
+   "line": 18,
+   "section": "outro",
+   "text": "Never travels back",
+   "window": [
+    189.715,
+    196.266
+   ],
+   "words": [
+    {
+     "word": "Never",
+     "start": 190.897,
+     "end": 192.339,
+     "score": 0.052
+    },
+    {
+     "word": "travels",
+     "start": 193.101,
+     "end": 194.243,
+     "score": 0.673
+    },
+    {
+     "word": "back",
+     "start": 194.403,
+     "end": 195.204,
+     "score": 0.332
+    }
+   ]
+  }
+ ]
+}

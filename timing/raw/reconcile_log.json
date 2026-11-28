@@ -1,0 +1,1065 @@
+[
+ {
+  "line": 1,
+  "word": "You",
+  "suno": 25.051,
+  "ctc": 25.072,
+  "whisper": 23.891,
+  "rule": "evidence",
+  "evidence": "whispered 'You': fricative noise from 25.02 after silence",
+  "start": 25.03,
+  "end_rule": "next_start",
+  "end": 25.25
+ },
+ {
+  "line": 1,
+  "word": "told",
+  "suno": 25.302,
+  "ctc": 25.272,
+  "whisper": 25.271,
+  "rule": "evidence",
+  "evidence": "'t' burst of 'told' at 25.24 (Suno 25.302, CTC 25.272)",
+  "start": 25.25,
+  "end_rule": "next_start",
+  "end": 25.707
+ },
+ {
+  "line": 1,
+  "word": "me",
+  "suno": 25.703,
+  "ctc": 25.712,
+  "whisper": 25.491,
+  "rule": "agree(mean suno,ctc)",
+  "start": 25.707,
+  "end_rule": "next_start",
+  "end": 26.367
+ },
+ {
+  "line": 1,
+  "word": "even",
+  "suno": 26.342,
+  "ctc": 26.393,
+  "whisper": 25.791,
+  "rule": "agree(mean suno,ctc)",
+  "start": 26.367,
+  "end_rule": "next_start",
+  "end": 27.207
+ },
+ {
+  "line": 1,
+  "word": "the",
+  "suno": 27.221,
+  "ctc": 27.194,
+  "whisper": 26.771,
+  "rule": "agree(mean suno,ctc)",
+  "start": 27.207,
+  "end_rule": "next_start",
+  "end": 27.753
+ },
+ {
+  "line": 1,
+  "word": "darkest",
+  "suno": 27.772,
+  "ctc": 27.734,
+  "whisper": 27.231,
+  "rule": "agree(mean suno,ctc)",
+  "start": 27.753,
+  "end_rule": "next_start",
+  "end": 29.82
+ },
+ {
+  "line": 1,
+  "word": "star",
+  "suno": 29.784,
+  "ctc": 29.856,
+  "whisper": 29.291,
+  "rule": "agree(mean suno,ctc)",
+  "start": 29.82,
+  "end_rule": "activity_end",
+  "end": 30.75
+ },
+ {
+  "line": 2,
+  "word": "Remembers",
+  "suno": 34.918,
+  "ctc": 34.68,
+  "whisper": 34.418,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 0.27,
+   "ctc": 1.108,
+   "whisper": 0.651
+  },
+  "start": 34.68,
+  "end_rule": "next_start",
+  "end": 35.993
+ },
+ {
+  "line": 2,
+  "word": "every",
+  "suno": 35.963,
+  "ctc": 36.023,
+  "whisper": 35.618,
+  "rule": "agree(mean suno,ctc)",
+  "start": 35.993,
+  "end_rule": "next_start",
+  "end": 37.09
+ },
+ {
+  "line": 2,
+  "word": "single",
+  "suno": 37.211,
+  "ctc": 37.366,
+  "whisper": 36.458,
+  "rule": "evidence",
+  "scores": {
+   "suno": 0.458,
+   "ctc": 0.759
+  },
+  "evidence": "'s' frication of 'single' starts 37.08 (Suno 37.211 mid-fricative, CTC 37.366 at vowel)",
+  "start": 37.09,
+  "end_rule": "next_start",
+  "end": 39.355
+ },
+ {
+  "line": 2,
+  "word": "trace",
+  "suno": 39.358,
+  "ctc": 39.351,
+  "whisper": 37.638,
+  "rule": "agree(mean suno,ctc)",
+  "start": 39.355,
+  "end_rule": "activity_end",
+  "end": 40.209
+ },
+ {
+  "line": 3,
+  "word": "Written",
+  "suno": 44.506,
+  "ctc": 44.57,
+  "whisper": 44.346,
+  "rule": "evidence",
+  "evidence": "level step -34 -> -27 dB at 44.47 ('Wr' onset); 44.31-44.45 is breath-like noise (centroid ~5 kHz)",
+  "start": 44.47,
+  "end_rule": "next_start",
+  "end": 45.479
+ },
+ {
+  "line": 3,
+  "word": "in",
+  "suno": 45.479,
+  "ctc": 45.613,
+  "whisper": 45.266,
+  "rule": "evidence",
+  "scores": {
+   "suno": 0.82,
+   "ctc": 0.423,
+   "whisper": 0.388
+  },
+  "evidence": "pitch step 60->61 at 45.50; Suno kept (CTC 45.613 late)",
+  "start": 45.479,
+  "end_rule": "next_start",
+  "end": 46.062
+ },
+ {
+  "line": 3,
+  "word": "a",
+  "suno": 46.062,
+  "ctc": 46.175,
+  "whisper": 46.006,
+  "rule": "evidence",
+  "scores": {
+   "suno": 1.287,
+   "ctc": 0.409,
+   "whisper": 1.314
+  },
+  "evidence": "'n'->'a' transition at 46.06; Suno kept (CTC 46.175 late)",
+  "start": 46.062,
+  "end_rule": "next_start",
+  "end": 46.94
+ },
+ {
+  "line": 3,
+  "word": "veil",
+  "suno": 46.901,
+  "ctc": 46.978,
+  "whisper": 46.126,
+  "rule": "agree(mean suno,ctc)",
+  "start": 46.94,
+  "end_rule": "next_start",
+  "end": 48.482
+ },
+ {
+  "line": 3,
+  "word": "of",
+  "suno": 48.482,
+  "ctc": 48.603,
+  "whisper": 47.126,
+  "rule": "evidence",
+  "scores": {
+   "suno": 0.607,
+   "ctc": 0.437
+  },
+  "evidence": "RMS +3.5 dB and centroid rise at 48.50 = 'of' vowel; Suno kept (CTC 48.603 late)",
+  "start": 48.482,
+  "end_rule": "next_start",
+  "end": 49.031
+ },
+ {
+  "line": 3,
+  "word": "light",
+  "suno": 48.997,
+  "ctc": 49.064,
+  "whisper": 48.706,
+  "rule": "agree(mean suno,ctc)",
+  "start": 49.031,
+  "end_rule": "activity_end",
+  "end": 52.181
+ },
+ {
+  "line": 4,
+  "word": "Nothing",
+  "suno": 54.149,
+  "ctc": 54.09,
+  "whisper": 53.369,
+  "rule": "evidence",
+  "evidence": "voicing onset 54.03 after breath 53.63-53.83 (Suno 54.149, CTC 54.090)",
+  "start": 54.03,
+  "end_rule": "next_start",
+  "end": 55.009
+ },
+ {
+  "line": 4,
+  "word": "time",
+  "suno": 54.986,
+  "ctc": 55.032,
+  "whisper": 54.349,
+  "rule": "agree(mean suno,ctc)",
+  "start": 55.009,
+  "end_rule": "next_start",
+  "end": 55.662
+ },
+ {
+  "line": 4,
+  "word": "can",
+  "suno": 55.693,
+  "ctc": 55.632,
+  "whisper": 55.109,
+  "rule": "agree(mean suno,ctc)",
+  "start": 55.662,
+  "end_rule": "next_start",
+  "end": 56.313
+ },
+ {
+  "line": 4,
+  "word": "quite",
+  "suno": 56.502,
+  "ctc": 56.313,
+  "whisper": 55.769,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 0.315,
+   "ctc": 1.307
+  },
+  "start": 56.313,
+  "end_rule": "next_start",
+  "end": 58.175
+ },
+ {
+  "line": 4,
+  "word": "erase",
+  "suno": 58.593,
+  "ctc": 58.175,
+  "whisper": 56.769,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 1.081,
+   "ctc": 1.427
+  },
+  "start": 58.175,
+  "end_rule": "activity_end",
+  "end": 59.285
+ },
+ {
+  "line": 5,
+  "word": "A",
+  "suno": 62.332,
+  "ctc": 62.317,
+  "whisper": 61.132,
+  "rule": "evidence",
+  "evidence": "onset burst 62.28 after silence",
+  "start": 62.29,
+  "end_rule": "next_start",
+  "end": 62.506
+ },
+ {
+  "line": 5,
+  "word": "thousand",
+  "suno": 62.494,
+  "ctc": 62.518,
+  "whisper": 62.572,
+  "rule": "agree(mean suno,ctc)",
+  "start": 62.506,
+  "end_rule": "next_start",
+  "end": 63.457
+ },
+ {
+  "line": 5,
+  "word": "timelines",
+  "suno": 63.472,
+  "ctc": 63.442,
+  "whisper": 63.072,
+  "rule": "agree(mean suno,ctc)",
+  "start": 63.457,
+  "end_rule": "next_start",
+  "end": 64.649
+ },
+ {
+  "line": 5,
+  "word": "run",
+  "suno": 64.629,
+  "ctc": 64.668,
+  "whisper": 64.032,
+  "rule": "agree(mean suno,ctc)",
+  "start": 64.649,
+  "end_rule": "activity_end",
+  "end": 65.332
+ },
+ {
+  "line": 6,
+  "word": "Mandala",
+  "suno": 67.038,
+  "ctc": 67.037,
+  "whisper": 66.754,
+  "rule": "agree(mean suno,ctc)",
+  "start": 67.037,
+  "end_rule": "next_start",
+  "end": 67.87
+ },
+ {
+  "line": 6,
+  "word": "scatters",
+  "suno": 67.9,
+  "ctc": 67.839,
+  "whisper": 67.614,
+  "rule": "agree(mean suno,ctc)",
+  "start": 67.87,
+  "end_rule": "next_start",
+  "end": 68.669
+ },
+ {
+  "line": 6,
+  "word": "every",
+  "suno": 68.638,
+  "ctc": 68.701,
+  "whisper": 68.594,
+  "rule": "agree(mean suno,ctc)",
+  "start": 68.669,
+  "end_rule": "next_start",
+  "end": 69.398
+ },
+ {
+  "line": 6,
+  "word": "turn",
+  "suno": 69.393,
+  "ctc": 69.403,
+  "whisper": 68.914,
+  "rule": "agree(mean suno,ctc)",
+  "start": 69.398,
+  "end_rule": "activity_end",
+  "end": 71.228
+ },
+ {
+  "line": 7,
+  "word": "Let",
+  "suno": 71.557,
+  "ctc": 71.507,
+  "whisper": 70.706,
+  "rule": "agree(mean suno,ctc)",
+  "start": 71.532,
+  "end_rule": "next_start",
+  "end": 71.807
+ },
+ {
+  "line": 7,
+  "word": "the",
+  "suno": 71.901,
+  "ctc": 71.807,
+  "whisper": 71.646,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 1.041,
+   "ctc": 0.959,
+   "whisper": 0.404
+  },
+  "start": 71.807,
+  "end_rule": "next_start",
+  "end": 72.028
+ },
+ {
+  "line": 7,
+  "word": "colors",
+  "suno": 72.163,
+  "ctc": 72.028,
+  "whisper": 71.866,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 0.477,
+   "ctc": 1.531,
+   "whisper": 0.959
+  },
+  "start": 72.028,
+  "end_rule": "next_start",
+  "end": 72.989
+ },
+ {
+  "line": 7,
+  "word": "come",
+  "suno": 73.07,
+  "ctc": 72.989,
+  "whisper": 72.546,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 0.364,
+   "ctc": 0.568
+  },
+  "start": 72.989,
+  "end_rule": "next_start",
+  "end": 73.668
+ },
+ {
+  "line": 7,
+  "word": "undone",
+  "suno": 73.668,
+  "ctc": 73.87,
+  "whisper": 73.166,
+  "rule": "evidence",
+  "scores": {
+   "suno": 0.908,
+   "ctc": 0.386
+  },
+  "evidence": "nasal 'm' of 'come' (centroid ~2 kHz) 73.42-73.66, vowel of 'un-' opens 73.67; Suno kept (CTC 73.870 late)",
+  "start": 73.668,
+  "end_rule": "activity_end",
+  "end": 77.424
+ },
+ {
+  "line": 8,
+  "word": "Manuscripts",
+  "suno": 78.148,
+  "ctc": 78.114,
+  "whisper": 77.588,
+  "rule": "agree(mean suno,ctc)",
+  "start": 78.131,
+  "end_rule": "next_start",
+  "end": 79.346
+ },
+ {
+  "line": 8,
+  "word": "don't",
+  "suno": 79.352,
+  "ctc": 79.34,
+  "whisper": 79.188,
+  "rule": "agree(mean suno,ctc)",
+  "start": 79.346,
+  "end_rule": "silence",
+  "end": 79.729
+ },
+ {
+  "line": 8,
+  "word": "burn",
+  "suno": 79.931,
+  "ctc": 79.943,
+  "whisper": 79.828,
+  "rule": "agree(mean suno,ctc)",
+  "start": 79.937,
+  "end_rule": "activity_end",
+  "end": 80.617
+ },
+ {
+  "line": 9,
+  "word": "A",
+  "suno": 121.041,
+  "ctc": 121.062,
+  "whisper": 121.101,
+  "rule": "evidence",
+  "evidence": "onset burst 121.01 after silence",
+  "start": 121.02,
+  "end_rule": "next_start",
+  "end": 121.203
+ },
+ {
+  "line": 9,
+  "word": "woman's",
+  "suno": 121.319,
+  "ctc": 121.203,
+  "whisper": 121.201,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 1.269,
+   "ctc": 1.192,
+   "whisper": 1.192
+  },
+  "start": 121.203,
+  "end_rule": "next_start",
+  "end": 122.202
+ },
+ {
+  "line": 9,
+  "word": "ghost",
+  "suno": 122.179,
+  "ctc": 122.224,
+  "whisper": 121.941,
+  "rule": "agree(mean suno,ctc)",
+  "start": 122.202,
+  "end_rule": "next_start",
+  "end": 123.245
+ },
+ {
+  "line": 9,
+  "word": "in",
+  "suno": 123.102,
+  "ctc": 123.245,
+  "whisper": 122.541,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 0.726,
+   "ctc": 1.195
+  },
+  "start": 123.245,
+  "end_rule": "next_start",
+  "end": 123.866
+ },
+ {
+  "line": 9,
+  "word": "every",
+  "suno": 123.761,
+  "ctc": 123.866,
+  "whisper": 123.441,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 1.247,
+   "ctc": 0.905
+  },
+  "start": 123.866,
+  "end_rule": "next_start",
+  "end": 125.55
+ },
+ {
+  "line": 9,
+  "word": "cell",
+  "suno": 125.681,
+  "ctc": 125.828,
+  "whisper": 124.161,
+  "rule": "evidence",
+  "scores": {
+   "suno": 0.327,
+   "ctc": 0.416
+  },
+  "evidence": "'s' of 'cell' starts 125.55 (Suno 125.681, CTC 125.828 both late)",
+  "start": 125.55,
+  "end_rule": "activity_end",
+  "end": 126.552
+ },
+ {
+  "line": 10,
+  "word": "A",
+  "suno": 130.658,
+  "ctc": 130.661,
+  "whisper": 129.458,
+  "rule": "evidence",
+  "evidence": "onset burst 130.62 after silence",
+  "start": 130.62,
+  "end_rule": "next_start",
+  "end": 130.875
+ },
+ {
+  "line": 10,
+  "word": "thousand",
+  "suno": 130.848,
+  "ctc": 130.901,
+  "whisper": 130.938,
+  "rule": "agree(mean suno,ctc)",
+  "start": 130.875,
+  "end_rule": "next_start",
+  "end": 131.93
+ },
+ {
+  "line": 10,
+  "word": "echoes",
+  "suno": 132.366,
+  "ctc": 132.003,
+  "whisper": 131.338,
+  "rule": "evidence",
+  "scores": {
+   "suno": 1.487,
+   "ctc": 0.488
+  },
+  "evidence": "vowel 'e-' of 'echoes' starts 131.93 after 'd' of 'thousand'; 132.37-132.44 is the 'ch' (k) inside the word, where Suno put the start",
+  "start": 131.93,
+  "end_rule": "next_start",
+  "end": 133.4
+ },
+ {
+  "line": 10,
+  "word": "of",
+  "suno": 133.319,
+  "ctc": 133.486,
+  "whisper": 132.458,
+  "rule": "evidence",
+  "scores": {
+   "suno": 1.451,
+   "ctc": 1.119
+  },
+  "evidence": "end of 'z' frication of 'echoes' / voicing onset of 'of' at 133.40 (Suno 133.319, CTC 133.486)",
+  "start": 133.4,
+  "end_rule": "next_start",
+  "end": 134.808
+ },
+ {
+  "line": 10,
+  "word": "her",
+  "suno": 134.786,
+  "ctc": 134.829,
+  "whisper": 133.518,
+  "rule": "agree(mean suno,ctc)",
+  "start": 134.808,
+  "end_rule": "next_start",
+  "end": 135.387
+ },
+ {
+  "line": 10,
+  "word": "name",
+  "suno": 135.365,
+  "ctc": 135.41,
+  "whisper": 134.898,
+  "rule": "agree(mean suno,ctc)",
+  "start": 135.387,
+  "end_rule": "activity_end",
+  "end": 136.959
+ },
+ {
+  "line": 11,
+  "word": "Though",
+  "suno": 140.486,
+  "ctc": 140.489,
+  "whisper": 140.506,
+  "rule": "evidence",
+  "evidence": "strong 'Th' frication (centroid 7-7.6 kHz, zcr .75, like this singer's 'the' at 140.84) from 140.34 after silence; Suno/CTC 140.49 mark the vowel",
+  "start": 140.34,
+  "end_rule": "next_start",
+  "end": 140.866
+ },
+ {
+  "line": 11,
+  "word": "the",
+  "suno": 140.884,
+  "ctc": 140.849,
+  "whisper": 140.666,
+  "rule": "agree(mean suno,ctc)",
+  "start": 140.866,
+  "end_rule": "next_start",
+  "end": 141.395
+ },
+ {
+  "line": 11,
+  "word": "years",
+  "suno": 141.38,
+  "ctc": 141.411,
+  "whisper": 140.926,
+  "rule": "agree(mean suno,ctc)",
+  "start": 141.395,
+  "end_rule": "next_start",
+  "end": 142.052
+ },
+ {
+  "line": 11,
+  "word": "dissolve",
+  "suno": 142.765,
+  "ctc": 142.052,
+  "whisper": 141.646,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 0.364,
+   "ctc": 1.003
+  },
+  "start": 142.052,
+  "end_rule": "next_start",
+  "end": 145.018
+ },
+ {
+  "line": 11,
+  "word": "away",
+  "suno": 142.859,
+  "ctc": 145.018,
+  "whisper": 143.166,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 0.303,
+   "ctc": 1.399
+  },
+  "start": 145.018,
+  "end_rule": "activity_end",
+  "end": 147.994
+ },
+ {
+  "line": 12,
+  "word": "Her",
+  "suno": 149.804,
+  "ctc": 149.805,
+  "whisper": 148.684,
+  "rule": "agree(mean suno,ctc)",
+  "start": 149.805,
+  "end_rule": "next_start",
+  "end": 150.062
+ },
+ {
+  "line": 12,
+  "word": "hologram",
+  "suno": 150.059,
+  "ctc": 150.065,
+  "whisper": 149.944,
+  "rule": "agree(mean suno,ctc)",
+  "start": 150.062,
+  "end_rule": "next_start",
+  "end": 152.247
+ },
+ {
+  "line": 12,
+  "word": "remains",
+  "suno": 152.435,
+  "ctc": 152.247,
+  "whisper": 151.204,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 0.448,
+   "ctc": 1.962
+  },
+  "start": 152.247,
+  "end_rule": "next_start",
+  "end": 153.96
+ },
+ {
+  "line": 12,
+  "word": "the",
+  "suno": 154,
+  "ctc": 154.009,
+  "whisper": 153.964,
+  "rule": "evidence",
+  "evidence": "'th' frication 153.96",
+  "start": 153.96,
+  "end_rule": "next_start",
+  "end": 154.36
+ },
+ {
+  "line": 12,
+  "word": "same",
+  "suno": 154.453,
+  "ctc": 154.609,
+  "whisper": 154.064,
+  "rule": "evidence",
+  "scores": {
+   "suno": 0.255,
+   "ctc": 0.278
+  },
+  "evidence": "'s' of 'same' starts 154.36 (Suno 154.453, CTC 154.609)",
+  "start": 154.36,
+  "end_rule": "activity_end",
+  "end": 155.646
+ },
+ {
+  "line": 13,
+  "word": "A",
+  "suno": 158.278,
+  "ctc": 158.281,
+  "whisper": 158.218,
+  "rule": "evidence",
+  "evidence": "onset burst 158.24 after silence",
+  "start": 158.25,
+  "end_rule": "next_start",
+  "end": 158.497
+ },
+ {
+  "line": 13,
+  "word": "thousand",
+  "suno": 158.492,
+  "ctc": 158.502,
+  "whisper": 158.578,
+  "rule": "agree(mean suno,ctc)",
+  "start": 158.497,
+  "end_rule": "next_start",
+  "end": 159.446
+ },
+ {
+  "line": 13,
+  "word": "timelines",
+  "suno": 159.468,
+  "ctc": 159.424,
+  "whisper": 158.978,
+  "rule": "agree(mean suno,ctc)",
+  "start": 159.446,
+  "end_rule": "next_start",
+  "end": 160.631
+ },
+ {
+  "line": 13,
+  "word": "run",
+  "suno": 160.615,
+  "ctc": 160.647,
+  "whisper": 159.878,
+  "rule": "agree(mean suno,ctc)",
+  "start": 160.631,
+  "end_rule": "activity_end",
+  "end": 161.463
+ },
+ {
+  "line": 14,
+  "word": "Mandala",
+  "suno": 163.046,
+  "ctc": 163.013,
+  "whisper": 162.991,
+  "rule": "agree(mean suno,ctc)",
+  "start": 163.029,
+  "end_rule": "next_start",
+  "end": 163.861
+ },
+ {
+  "line": 14,
+  "word": "scatters",
+  "suno": 163.887,
+  "ctc": 163.835,
+  "whisper": 163.591,
+  "rule": "agree(mean suno,ctc)",
+  "start": 163.861,
+  "end_rule": "next_start",
+  "end": 164.652
+ },
+ {
+  "line": 14,
+  "word": "every",
+  "suno": 164.627,
+  "ctc": 164.677,
+  "whisper": 164.571,
+  "rule": "agree(mean suno,ctc)",
+  "start": 164.652,
+  "end_rule": "next_start",
+  "end": 165.238
+ },
+ {
+  "line": 14,
+  "word": "turn",
+  "suno": 165.336,
+  "ctc": 165.238,
+  "whisper": 164.891,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 0.417,
+   "ctc": 2.419
+  },
+  "start": 165.238,
+  "end_rule": "activity_end",
+  "end": 167.22
+ },
+ {
+  "line": 15,
+  "word": "Let",
+  "suno": 167.531,
+  "ctc": 167.523,
+  "whisper": 166.721,
+  "rule": "agree(mean suno,ctc)",
+  "start": 167.527,
+  "end_rule": "next_start",
+  "end": 167.813
+ },
+ {
+  "line": 15,
+  "word": "the",
+  "suno": 167.842,
+  "ctc": 167.784,
+  "whisper": 167.601,
+  "rule": "agree(mean suno,ctc)",
+  "start": 167.813,
+  "end_rule": "next_start",
+  "end": 168.004
+ },
+ {
+  "line": 15,
+  "word": "colors",
+  "suno": 168.149,
+  "ctc": 168.004,
+  "whisper": 167.821,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 0.526,
+   "ctc": 1.285,
+   "whisper": 1.345
+  },
+  "start": 168.004,
+  "end_rule": "next_start",
+  "end": 168.987
+ },
+ {
+  "line": 15,
+  "word": "come",
+  "suno": 169.067,
+  "ctc": 168.987,
+  "whisper": 168.621,
+  "rule": "disagree->ctc",
+  "scores": {
+   "suno": 0.332,
+   "ctc": 0.67
+  },
+  "start": 168.987,
+  "end_rule": "next_start",
+  "end": 169.634
+ },
+ {
+  "line": 15,
+  "word": "undone",
+  "suno": 169.634,
+  "ctc": 169.91,
+  "whisper": 169.161,
+  "rule": "evidence",
+  "scores": {
+   "suno": 0.36,
+   "ctc": 0.726
+  },
+  "evidence": "nasal 'm' of 'come' 169.40-169.63, vowel of 'un-' opens 169.64; Suno kept (CTC 169.910 late)",
+  "start": 169.634,
+  "end_rule": "activity_end",
+  "end": 172.508
+ },
+ {
+  "line": 16,
+  "word": "Manuscripts",
+  "suno": 174.149,
+  "ctc": 174.091,
+  "whisper": 173.669,
+  "rule": "agree(mean suno,ctc)",
+  "start": 174.12,
+  "end_rule": "next_start",
+  "end": 175.329
+ },
+ {
+  "line": 16,
+  "word": "don't",
+  "suno": 175.346,
+  "ctc": 175.313,
+  "whisper": 175.169,
+  "rule": "agree(mean suno,ctc)",
+  "start": 175.329,
+  "end_rule": "silence",
+  "end": 175.631
+ },
+ {
+  "line": 16,
+  "word": "burn",
+  "suno": 175.917,
+  "ctc": 175.914,
+  "whisper": 175.769,
+  "rule": "agree(mean suno,ctc)",
+  "start": 175.916,
+  "end_rule": "activity_end",
+  "end": 176.559
+ },
+ {
+  "line": 17,
+  "word": "The",
+  "suno": 183.449,
+  "ctc": 183.394,
+  "whisper": 183.109,
+  "rule": "evidence",
+  "evidence": "onset burst 183.35 after silence; 183.08-183.28 is breath (centroid 4.6 kHz) then silence",
+  "start": 183.35,
+  "end_rule": "next_start",
+  "end": 183.713
+ },
+ {
+  "line": 17,
+  "word": "river",
+  "suno": 183.71,
+  "ctc": 183.715,
+  "whisper": 183.529,
+  "rule": "agree(mean suno,ctc)",
+  "start": 183.713,
+  "end_rule": "next_start",
+  "end": 184.272
+ },
+ {
+  "line": 17,
+  "word": "takes",
+  "suno": 184.245,
+  "ctc": 184.298,
+  "whisper": 183.849,
+  "rule": "agree(mean suno,ctc)",
+  "start": 184.272,
+  "end_rule": "next_start",
+  "end": 184.716
+ },
+ {
+  "line": 17,
+  "word": "a",
+  "suno": 184.713,
+  "ctc": 184.72,
+  "whisper": 184.349,
+  "rule": "agree(mean suno,ctc)",
+  "start": 184.716,
+  "end_rule": "next_start",
+  "end": 184.919
+ },
+ {
+  "line": 17,
+  "word": "different",
+  "suno": 184.957,
+  "ctc": 184.881,
+  "whisper": 184.689,
+  "rule": "agree(mean suno,ctc)",
+  "start": 184.919,
+  "end_rule": "next_start",
+  "end": 185.791
+ },
+ {
+  "line": 17,
+  "word": "track",
+  "suno": 185.777,
+  "ctc": 185.805,
+  "whisper": 185.289,
+  "rule": "agree(mean suno,ctc)",
+  "start": 185.791,
+  "end_rule": "activity_end",
+  "end": 187.135
+ },
+ {
+  "line": 18,
+  "word": "Never",
+  "suno": 190.915,
+  "ctc": 190.897,
+  "whisper": 189.715,
+  "rule": "agree(mean suno,ctc)",
+  "start": 190.906,
+  "end_rule": "next_start",
+  "end": 193.105
+ },
+ {
+  "line": 18,
+  "word": "travels",
+  "suno": 193.108,
+  "ctc": 193.101,
+  "whisper": 191.995,
+  "rule": "agree(mean suno,ctc)",
+  "start": 193.105,
+  "end_rule": "next_start",
+  "end": 194.385
+ },
+ {
+  "line": 18,
+  "word": "back",
+  "suno": 194.366,
+  "ctc": 194.403,
+  "whisper": 193.375,
+  "rule": "agree(mean suno,ctc)",
+  "start": 194.385,
+  "end_rule": "activity_end",
+  "end": 194.698
+ }
+]

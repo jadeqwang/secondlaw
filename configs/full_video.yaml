@@ -1,0 +1,37 @@
+# Full music video (phase 2) - STUB. Same engine, same timeline, same layers, minus the lyrics,
+# at full intensity, plus generated footage dropped in through hooks (no code changes needed).
+extends: karaoke.yaml
+name: full_video
+intensity: 1.0
+layers:
+  - {id: pigment_ground, module: background, blend: normal, opacity: 1.0}
+  - {id: mandala,        module: mandala,    blend: normal, opacity: 1.0}
+  - {id: particles,      module: particles,  blend: normal, opacity: 1.0}
+  - {id: light_traces,   module: light,      blend: screen, opacity: 1.0}
+  - {id: river,          module: river,      blend: screen, opacity: 1.0}
+modules:
+  particles: {lyric_band_dim: 0.0}
+# Footage hooks: times are references into the timing files, never raw numbers.
+footage:
+  - id: intro_grain_plate              # example; enable once the approved clip exists
+    enabled: false
+    path: assets/generated/intro_grain_fall.mp4
+    in: "section:intro"
+    out: "section_end:intro"
+    insert_after: pigment_ground
+    blend: screen
+    opacity: 0.6
+    grade: true                        # graded through style/grade.py to match the palette
+    fade_in: 2.0
+    fade_out: 1.5
+  - id: outro_river_texture
+    enabled: false
+    path: assets/generated/outro_braided_river.mp4
+    in: "section:gap"
+    out: "section_end:ending"
+    insert_before: river
+    blend: multiply
+    opacity: 0.5
+encode:
+  outputs:
+    full: out/second_law_full_video.mp4

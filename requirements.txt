@@ -1,0 +1,10 @@
+# Python 3.11+ (built and tested with 3.12). System: ffmpeg/ffprobe 6+ (libx264, prores_ks, aac).
+numpy>=2.0
+scipy>=1.11
+pyyaml>=6.0
+soundfile>=0.12
+opencv-python-headless>=4.9
+skia-python>=138.0
+uharfbuzz>=0.40
+pillow>=10.0
+pytest>=8.0

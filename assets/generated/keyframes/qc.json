@@ -1,0 +1,106 @@
+{
+ "assets/generated/keyframes/intro_grains_fall/intro_grains_fall__v1.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass. Single ochre grain falling to a pale-gold light line; faint survey-plate arcs top-left (non-radial, off-frame); pigment heap lower-left. No text/faces."
+ },
+ "assets/generated/keyframes/intro_grains_fall/intro_grains_fall__v2.png": {
+  "status": "rejected_by_qc",
+  "notes": "Grains read as hanging on threads (pendants), not falling; a video model would animate them dangling. Also a large arc of light top-left."
+ },
+ "assets/generated/keyframes/intro_grains_fall/intro_grains_fall__v3.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass. Stream of cinnabar and gold-leaf grains falling onto a heap on a pale-gold light line; survey arcs top-left. Busier than v1; right-side action keeps lyric band mostly calm."
+ },
+ "assets/generated/keyframes/intro_grains_fall/intro_grains_fall__end.png": {
+  "status": "rejected_by_qc",
+  "notes": "Camera jumped to top-down with big pigment heaps; does not continue any start variant (needs same camera as start). Regenerated as an edit of v1."
+ },
+ "assets/generated/keyframes/pigment_texture_plates/pigment_texture_plates__v1_lapis.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass. Lapis-dominant granular plate with cinnabar/ochre/malachite edges and gold-leaf flecks; matte, no pattern. Caveat: the locked prompt bakes in thin light lines; for clipping onto the mandala these may need masking, or a no-linework regeneration."
+ },
+ "assets/generated/keyframes/pigment_texture_plates/pigment_texture_plates__v2_cinnabar.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass. Even cinnabar plate, fine granularity, small lapis/malachite/gold accents; on palette. Caveat: the locked prompt bakes in thin light lines; for clipping onto the mandala these may need masking, or a no-linework regeneration."
+ },
+ "assets/generated/keyframes/pigment_texture_plates/pigment_texture_plates__v3_malachite.png": {
+  "status": "rejected_by_qc",
+  "notes": "Off-palette: greens read as bright emerald/lime, well above malachite #1F7A5A, and saturated toward neon. Regenerated darker with no linework."
+ },
+ "assets/generated/keyframes/pigment_texture_plates/pigment_texture_plates__v4_ochre.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass. Ochre plate with gold-leaf flakes and lapis/cinnabar/malachite specks; matte. Caveat: the locked prompt bakes in thin light lines; for clipping onto the mandala these may need masking, or a no-linework regeneration."
+ },
+ "assets/generated/keyframes/ground_grain_plate/ground_grain_plate__v1.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass. Dark wood board, faint scratches, sparse pigment specks at the edges, centre clean (good under lyrics). Slightly brown vs #0A0908: grade down in grade.py."
+ },
+ "assets/generated/keyframes/ground_grain_plate/ground_grain_plate__v2.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass. Matte black stone-sand ground, pigment spill and two light arcs in the top-left corner only, faint gold scratch lower-right. Very close to #0A0908."
+ },
+ "assets/generated/keyframes/instrumental_pigment_wind/instrumental_pigment_wind__v1.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass. Dense mixed-pigment gust lifting off the board at left and streaming right, with pale-gold/cool-white wind threads. Strongest candidate. Wind direction matches L->R."
+ },
+ "assets/generated/keyframes/instrumental_pigment_wind/instrumental_pigment_wind__v2.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass with caveat: four parallel colour ribbons read a little like painted stripes or a flag, with less sense of grains in flight than v1. On palette, L->R."
+ },
+ "assets/generated/keyframes/instrumental_pigment_wind/instrumental_pigment_wind__v3.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass. Low-angle drift of cinnabar/ochre lifting right, light threads trace the drift's former shape. Calm upper half (lyric band could sit there)."
+ },
+ "assets/generated/keyframes/instrumental_pigment_wind/instrumental_pigment_wind__end.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass (END frame). Thin sparse drift of grains along fading light threads, frame mostly empty. Pairs best with v1/v2 (same side-on, L->R)."
+ },
+ "assets/generated/keyframes/verse2_cell_division_light/verse2_cell_division_light__v1.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass. One wavy cell outline + nucleus in pale-gold/cool-white line, off-centre left; pigment dust right. Diagrammatic, no people. Single circle, not radial/mandala."
+ },
+ "assets/generated/keyframes/verse2_cell_division_light/verse2_cell_division_light__v2.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass. Pinching figure-eight in pale-gold line with faint construction lines, right of centre. Best survey-plate feel."
+ },
+ "assets/generated/keyframes/verse2_cell_division_light/verse2_cell_division_light__v3.png": {
+  "status": "rejected_by_qc",
+  "notes": "Reads as glowing microscopy/biological illustration: fuzzy chromatin blobs, heavy glow and a dense line tangle instead of thin linework. Too close to macro-cell imagery (out of scope)."
+ },
+ "assets/generated/keyframes/verse2_cell_division_light/verse2_cell_division_light__end.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass (END frame). Irregular foam-like cluster of divided cells in light lines over pigment; not radial or grid. Fills the frame: mask the lyric band. Flat diagram plane, so it chains with any start."
+ },
+ "assets/generated/keyframes/outro_braided_river/outro_braided_river__v1.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass. Braided light channels flowing L->R over pigment gravel bars; clean channel paths, good trace source."
+ },
+ "assets/generated/keyframes/outro_braided_river/outro_braided_river__v2.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass. Diagonal braided delta in cool-white/gold line, darker and calmer; right third nearly empty. Channels finer (more 'survey chart')."
+ },
+ "assets/generated/keyframes/outro_braided_river/outro_braided_river__v3.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass with caveat: most saturated and busiest of the three, with large gold-leaf patches; would need strong grading under lyrics."
+ },
+ "assets/generated/keyframes/outro_braided_river/outro_braided_river__end.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass (END frame) with caveat: one new bright main channel with old channels dim, as intended, but the main channel glows thick (heavier than 'thin' linework). New composition rather than a continuation of a start."
+ },
+ "assets/generated/keyframes/intro_grains_fall/intro_grains_fall__v4.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass (replaces rejected v2). Single ochre grain in free fall with a short cool-white streak, no thread; pale-gold horizon line; survey arcs top-left."
+ },
+ "assets/generated/keyframes/intro_grains_fall/intro_grains_fall__end_r2.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass (END frame, replaces rejected end). Image edit of v1 with v1 attached as reference: same camera and set; grain has landed on the light line and sends small arcs sideways. Pairs with v1 (and v4)."
+ },
+ "assets/generated/keyframes/pigment_texture_plates/pigment_texture_plates__v3_malachite_r2.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass (replaces rejected v3_malachite). Muted malachite plate, no light lines, sparse gold flecks; slightly brighter than #1F7A5A, so grade down. The cleanest plate for clipping onto the mandala."
+ },
+ "assets/generated/keyframes/verse2_cell_division_light/verse2_cell_division_light__v4.png": {
+  "status": "pending_artist_review",
+  "notes": "Pass with caveat (replaces rejected v3). Two just-separated cells with dashed construction lines, upper right; very clean survey-plate line art. Caveat: two circles with small centre dots could read as a pair of eyes (pareidolia), so judge before approving."
+ }
+}

@@ -1,0 +1,193 @@
+# Per-section visual parameters (no times: times come from lyrics_words.json via build_timing.py).
+# Each param is [start_value, end_value] across the section, eased over ~1-2 beats at boundaries.
+# Values here are FULL-VIDEO intensity; configs/karaoke.yaml applies intensity: 0.6.
+# Camera zoom is monotone (intro pull-back 1.06->1.0, then constant): no ping-pong, forward-only motion.
+sections:
+  intro:
+    visual: "Black ground. A single grain falls into light. Full mandala geometry appears faintly as a light-trace blueprint."
+    mandala_progress: [0.0, 0.05]
+    scatter: [0.0, 0.0]
+    saturation: [1.0, 1.0]
+    light_trace_strength: [0.0, 0.3]
+    wind: {strength: [0.0, 0.0], direction_deg: 0}
+    river: [0.0, 0.0]
+    camera: {zoom: [1.06, 1.0], rotation_deg_per_s: 0.0}
+    mandala_seed: 1
+    grain_fall: [frac:0.06, frac:0.42]          # the single grain's fall (time-free: fractions of the intro)
+    windows: {mandala_progress: [frac:0.42, end], light_trace_strength: [frac:0.40, end]}
+  verse1:
+    visual: "Pigment fills the outline ring by ring from the centre outward. Slow rotation (~1 deg/s)."
+    mandala_progress: [0.05, 0.6]
+    scatter: [0.0, 0.0]
+    saturation: [1.0, 1.0]
+    light_trace_strength: [0.3, 0.35]
+    wind: {strength: [0.0, 0.0], direction_deg: 0}
+    river: [0.0, 0.0]
+    camera: {zoom: [1.0, 1.0], rotation_deg_per_s: 1.0}
+    mandala_seed: 1
+  chorus1:
+    visual: "Completes by line 3 start. Line 2 ('Mandala scatters'): first ripple. Line 3 ('Let the colors come undone'): outer ring loosens, leaves light-traces."
+    mandala_progress: [0.6, 1.0]
+    mandala_complete_at: line_start:3   # third chorus line
+    ripple_at: line_start:2
+    outer_ring_loosen_at: line_start:3
+    scatter: [0.0, 0.25]
+    saturation: [1.0, 1.0]
+    light_trace_strength: [0.35, 0.5]
+    wind: {strength: [0.0, 0.15], direction_deg: 0}
+    river: [0.0, 0.0]
+    camera: {zoom: [1.0, 1.0], rotation_deg_per_s: 1.0}
+    mandala_seed: 1
+  instrumental:
+    visual: "The wind: grains lift in gusts, blow out of frame left-to-right. Light-trace outline of full mandala stays, glowing. Centered 'instrumental' + progress line."
+    mandala_progress: [1.0, 1.0]
+    scatter: [0.25, 0.85]
+    saturation: [1.0, 0.85]
+    light_trace_strength: [0.5, 0.8]
+    wind: {strength: [0.4, 1.0], direction_deg: 0, gusts: true}
+    river: [0.0, 0.0]
+    camera: {zoom: [1.0, 1.0], rotation_deg_per_s: 0.6}
+    mandala_seed: 1
+  verse2:
+    visual: "New grains arrive on the wind and settle into a second mandala (new motif seed, same family) inside the first one's unchanging light-trace (the hologram)."
+    mandala_progress: [0.0, 0.75]
+    scatter: [0.0, 0.0]
+    first_mandala_scatter: [0.85, 1.0]
+    saturation: [0.85, 0.85]
+    light_trace_strength: [0.8, 0.8]
+    wind: {strength: [0.4, 0.1], direction_deg: 0}
+    river: [0.0, 0.0]
+    camera: {zoom: [1.0, 1.0], rotation_deg_per_s: 1.0}
+    mandala_seed: 2
+  chorus2:
+    visual: "Completes, then from line 3 ('Let the colors come undone') the wind takes the whole mandala."
+    mandala_progress: [0.75, 1.0]
+    scatter_starts_at: line_start:3
+    scatter: [0.0, 1.0]
+    saturation: [0.75, 0.75]
+    light_trace_strength: [0.8, 0.9]
+    wind: {strength: [0.1, 1.0], direction_deg: 0, gusts: true}
+    river: [0.0, 0.0]
+    camera: {zoom: [1.0, 1.0], rotation_deg_per_s: 1.0}
+    mandala_seed: 2
+  gap:
+    visual: "Last grains blow away. Only light-traces remain; a river begins to draw itself in light lines."
+    mandala_progress: [1.0, 1.0]
+    scatter: [1.0, 1.0]
+    saturation: [0.75, 0.75]
+    light_trace_strength: [0.9, 0.6]
+    wind: {strength: [1.0, 0.0], direction_deg: 0}
+    river: [0.0, 0.4]
+    camera: {zoom: [1.0, 1.0], rotation_deg_per_s: 0.3}
+    mandala_seed: 2
+  outro:
+    visual: "Braided river in light (survey chart) keeps changing course, forward only. Hold almost still under 'Never travels back' (backing near-silent)."
+    river: [0.4, 1.0]
+    hold_still_from: line_start:2
+    windows: {river: [start, line_start:2]}   # river completes as the hold begins; nothing new is drawn under the silence
+    mandala_progress: [1.0, 1.0]
+    scatter: [1.0, 1.0]
+    saturation: [0.75, 0.75]
+    light_trace_strength: [0.6, 0.4]
+    wind: {strength: [0.0, 0.0], direction_deg: 0}
+    camera: {zoom: [1.0, 1.0], rotation_deg_per_s: 0.0}
+  ending:
+    visual: "Music surges once more, then fades. River lines fade one by one, old channels first. Black by fade_black_by; hold black."
+    river: [1.0, 1.0]
+    light: [1.0, 0.0]
+    flow_resume_at: start                      # river motes flow again with the surge
+    fade_black_by: 214.5    # from timing/analysis.json energy (fade -30 dBFS @212.6, -45 @214.5); light fade from ~210.5
+    mandala_progress: [1.0, 1.0]
+    scatter: [1.0, 1.0]
+    saturation: [0.75, 0.75]
+    light_trace_strength: [0.4, 0.0]
+    wind: {strength: [0.0, 0.0], direction_deg: 0}
+    camera: {zoom: [1.0, 1.0], rotation_deg_per_s: 0.0}
+
+# Layer stack (bottom -> top). compose.py reads this; any entry may be a module or a footage hook.
+layers:
+  - {id: pigment_ground, module: background}
+  - {id: mandala, module: mandala}
+  - {id: particles, module: particles}
+  - {id: light_traces, module: light}
+  - {id: river, module: river}
+  - {id: lyrics, module: lyrics}
+
+# Footage hooks: external video/image layers placed into the stack without code changes.
+# The four artist-approved generated clips (assets/generated/manifest.json video.selected), conformed by
+# tools/conform_footage.py from each hook's `conform:` block (source, slow-down factor) to exactly cover
+# [in, out] at 30 fps: forward-only slow motion, then a hold on the clip's own last frame. The engine
+# applies fades, placement (scale/offset) and the lyric-band mask (engine/compose.py Footage).
+# After changing in/out/conform: make timing && python tools/conform_footage.py && make layers composite encode
+footage:
+  - id: fx_intro_grains_fall          # shots.yaml intro_grains_fall: screen ~35%, centre-weighted, lyric band clear
+    path: assets/generated/video/_conformed/intro_grains_fall.mp4
+    conform: {source: assets/generated/video/intro_grains_fall/take_1.mp4, stretch: 2.0}
+    hold_last: true                   # after the slow-mo ends, hold the clip's own last frame until `out`
+    in: "section:intro+4.5"           # clip grain lands (src 3.0 s x2) at 10.5 s, with the procedural grain
+    out: "countdown:1-0.3"            # gone before the Verse 1 countdown
+    insert_after: pigment_ground      # above ground, under mandala and light_traces
+    blend: screen
+    opacity: 0.35
+    grade: true
+    grade_amount: 0.25                # keep the grain/line gold (0.5 read grey at 35%)
+    fade_in: 2.5
+    fade_out: 2.5
+    offset: [0.0, -0.15]              # lifts the clip's light line out of the lyric band
+    mask:
+      band: [0.64, 0.97]
+      band_feather: 0.06
+      radial: {center: [0.5, 0.45], r: [0.35, 0.95], floor: 0.25}
+  - id: fx_instrumental_pigment_wind  # screen ~30%, under the procedural particles
+    path: assets/generated/video/_conformed/instrumental_pigment_wind.mp4
+    conform: {source: assets/generated/video/instrumental_pigment_wind/take_2.mp4, stretch: 3.5}
+    hold_last: true                   # after the slow-mo ends, hold the clip's own last frame until `out`
+    in: "section:instrumental+0.4"
+    out: "countdown:9-0.4"            # gone before the Verse 2 countdown
+    insert_after: mandala             # above mandala, under particles
+    blend: screen
+    opacity: 0.30
+    grade: true
+    grade_amount: 0.5
+    fade_in: 2.5
+    fade_out: 3.0
+    mask:                             # soften under the centred INSTRUMENTAL label + progress line and
+      band: [0.66, 1.0]               # the clip's gravel floor (read as a table-top horizon)
+      band_feather: 0.06
+      band_floor: 0.35
+  - id: fx_verse2_cell_division_light # screen ~20%, upper/outer frame, out of the lyric band
+    path: assets/generated/video/_conformed/verse2_cell_division_light.mp4
+    conform: {source: assets/generated/video/verse2_cell_division_light/take_2.mp4, stretch: 3.7, decimate: 2}
+    hold_last: true                   # after the slow-mo ends, hold the clip's own last frame until `out`
+    in: "section:verse2"
+    out: "section_end:verse2"
+    insert_after: pigment_ground      # under the forming second mandala
+    blend: screen
+    opacity: 0.20
+    grade: true
+    grade_amount: 0.5
+    fade_in: 3.0
+    fade_out: 3.0
+    scale: 1.15
+    offset: [0.0, -0.10]
+    mask:
+      band: [0.60, 1.0]
+      band_feather: 0.08
+      radial: {center: [0.5, 0.355], r: [0.18, 0.42], floor: 0.35, invert: true}
+  - id: fx_outro_braided_river        # screen ~25%, under the procedural river; holds its own last frame
+    path: assets/generated/video/_conformed/outro_braided_river.mp4
+    conform: {source: assets/generated/video/outro_braided_river/take_2.mp4, stretch: 1.38}
+    hold_last: true                   # after the slow-mo ends, hold the clip's own last frame until `out`
+    in: "section:gap+0.5"             # course change completes by outro line 2 ("Never travels back")
+    out: "fade_black:ending"          # 214.5: fades out with the river lines
+    insert_after: pigment_ground      # above ground, under river (and under mandala traces)
+    blend: screen
+    opacity: 0.25
+    grade: true
+    grade_amount: 0.5
+    fade_in: 3.0
+    fade_out: 4.0
+    mask:
+      band: [0.64, 0.97]
+      band_feather: 0.06
+      band_floor: 0.35

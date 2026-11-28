@@ -1,0 +1,18 @@
+{
+ "model": "bytedance/seedance-2.0",
+ "tag": "verse2_cell_division_light",
+ "notes": "verse2_cell_division_light 1080p round2 continuous-shot prompt (take_1 broken)",
+ "input": {
+  "prompt": "Mineral pigment grains on a warm black ground (#0A0908), visible granular sand texture, ground lapis (#26619C), cinnabar (#D2412F), malachite (#1F7A5A) and ochre (#C8902E) pigment, touches of gold leaf (#D4AF37), thin glowing pale-gold (#F3E3B0) and cool-white (#E8F1FF) light linework like hologram outlines or the linework of an astronomical survey plate, matte surfaces, analog film grain, calm, quiet, high detail. Static camera, flat diagram plane. Drawn only in hair-thin glowing pale-gold and cool-white light lines: the pinched figure-eight cell outline completes its division into two round cells, then each of those pinches and divides, and their daughters divide again, generation after generation; new small outlines keep budding outward from the first pair, a few more every second, so the loose irregular cluster of many cells of different sizes grows continuously and only fills the frame at the very end. Older outlines dim slightly like older traces. The pigment ground stays still. Lines stay thin, like a survey-plate line drawing; the cluster is irregular, never a circle, ring or grid. No people, no faces, no hands, no text, no letters or numbers, no symmetric or radial layout, no mandala. Everything moves forward only, never reverses. Slow, calm, quiet motion. One single continuous unbroken shot: no cuts, no dissolves, no cross-fades, no scene change; every change happens gradually. Avoid: glossy, plastic, lens flare, bokeh, nebula, galaxy, space imagery, anime, cartoon, text, letters, numbers, watermark, logo, faces, people, hands, mandala structure, symmetric radial pattern, soft digital blur, oversaturated neon.",
+  "image": "file:assets/generated/video/_relay/refs/verse2_cell_division_light__v2_2048.jpg",
+  "duration": 10,
+  "last_frame_image": "file:assets/generated/video/_relay/refs/verse2_cell_division_light__end_2048.jpg",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "generate_audio": false,
+  "fps": 24,
+  "camera_fixed": true,
+  "watermark": false,
+  "use_virtual_avatar": false
+ }
+}

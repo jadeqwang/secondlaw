@@ -1,0 +1,42 @@
+{
+ "intro_grains_fall/take_1": {
+  "verdict": "pass",
+  "notes": "SELECTED. Starts on v1 (MAD 3.2) and ends on end_r2 (MAD 2.4). Static camera; the grain falls straight down along its streak, lands on the light line at ~4 s and sends small arcs sideways, then holds (~5 s of near-still tail, good for slowing/looping). Only the grain moves. No text, faces, symmetry or artifacts."
+ },
+ "instrumental_pigment_wind/take_1": {
+  "verdict": "fail",
+  "notes": "Starts on v1 and ends on the end frame (MAD 3.0 / 3.9), but dense -> sparse happens as a ~1.5 s dissolve around 4-5.5 s instead of grains blowing away, and from 4.5 s to the end the remaining content drifts LEFT on screen (optical flow mean dx about -1.5 to -2.4 px/2f): breaks the forward-only / wind L->R rule. Retaken."
+ },
+ "verse2_cell_division_light/take_1": {
+  "verdict": "fail",
+  "notes": "Starts on v2 and ends close to the end frame (MAD 3.1 / 6.2), but it is a hard cut at 4.0 s (frame 96) from the half-pinched cell straight to the full cluster: no visible division. Retaken."
+ },
+ "outro_braided_river/take_1": {
+  "verdict": "fail",
+  "notes": "Starts on v3 (MAD 7.8) but hard-cuts at 3.6 s (frame 86) to a near-end layout and then drifts away from it: the last frame does not match the end keyframe (MAD 28). Retaken."
+ },
+ "instrumental_pigment_wind/take_2": {
+  "verdict": "pass",
+  "notes": "SELECTED. Starts on v1 (MAD 3.4), ends on the end frame (MAD 2.8). No cuts. Locked camera; the gust keeps travelling right (optical-flow dx positive throughout, +3 to +6 px/2f, easing to +0.7 at the end), the bulk exits the right edge around 6-8 s and the board darkens, leaving the sparse drift on the light threads. Caveat: around 2-5 s the gust swells and the grains look closer/bigger before leaving. No text, faces or symmetry."
+ },
+ "instrumental_pigment_wind/take_3": {
+  "verdict": "error",
+  "notes": "minimax/h3 2K alternative: relay returned 7003 User Input Error (not billed). Not retried; seedance take_2 passed."
+ },
+ "verse2_cell_division_light/take_2": {
+  "verdict": "pass",
+  "notes": "SELECTED. Starts on v2 (MAD 3.1), ends on the end frame (MAD 4.7). No cuts: the figure-eight pinches tight (~2 s), then small outlines bud off it and the irregular cluster grows outward (3-6 s) and settles into the end layout, holding still 6-10 s. Growth phase is quicker than asked (most of it in ~3 s). Lines stay thin; cluster irregular, not radial or grid. No text, faces."
+ },
+ "verse2_cell_division_light/take_3": {
+  "verdict": "error",
+  "notes": "minimax/h3 2K alternative: 7003 User Input Error (not billed)."
+ },
+ "outro_braided_river/take_2": {
+  "verdict": "pass with caveat",
+  "notes": "SELECTED. Starts on v3 (MAD 5.5). No cuts. Locked camera; flow moves downstream (dx positive); from ~4 s a new bright main channel is drawn from the upper left through to the lower right while the old braids dim (5-7 s), then it holds. Caveat: the final frame matches the end keyframe's main-channel path, but the ground around it does not fully land on the end keyframe (MAD 14 vs 2-5 for the other shots: more pigment top right, lighter bars), so a hard cut to the end still would jump; use the clip's own last frame for freezes. No text, faces or symmetry."
+ },
+ "outro_braided_river/take_3": {
+  "verdict": "error",
+  "notes": "minimax/h3 2K alternative: 7003 User Input Error (not billed)."
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "ground":   {"warm_black": "#0A0908"},
+  "pigment":  {"lapis": "#26619C", "cinnabar": "#D2412F", "malachite": "#1F7A5A", "ochre": "#C8902E"},
+  "accent":   {"gold_leaf": "#D4AF37"},
+  "light":    {"pale_gold": "#F3E3B0", "cool_white": "#E8F1FF"},
+  "lyrics":   {"unsung": "#E8F1FF", "unsung_opacity": 0.8, "sung": "#F3E3B0", "next_line_opacity": 0.55, "label_opacity": 0.4}
+}

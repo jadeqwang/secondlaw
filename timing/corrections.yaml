@@ -1,0 +1,28 @@
+# By-ear / acoustic-evidence overrides, applied by build_timing.py after aligned_words.json.
+# line: 1-based in the 18-line display numbering; word_index: 0-based.
+# Evidence: isolated vocal stem (inputs/stems/vocals.wav), pyin voicing/pitch, RMS,
+# zero-crossing rate, spectral centroid, onset strength at 10 ms. Listen to
+# review/audio_checks/*.wav to confirm.
+words:
+  # --- Line 11 "Though the years dissolve away" (the brief's "line 10") ---
+  - {line: 11, word_index: 2, word: years, start: 141.395, end: 142.03,
+     note: "start agreed by Suno/CTC (consonant 141.35-141.47, C#4 vowel 141.47-141.83); end after final 's' frication 141.86-142.00 and RMS dip at 142.01"}
+  - {line: 11, word_index: 3, word: dissolve, start: 142.03, end: 144.49,
+     note: "'d' 142.03, 'di' on Ab4->Bb4 142.13-142.65, 'ss' frication 142.67-142.97, 'solve' held on F4 143.00-144.19, 'l' drop to Eb4 144.22-144.37, devoiced 'v' 144.40-144.49. Suno had 142.765-142.859 (94 ms, wrong)"}
+  - {line: 11, word_index: 4, word: away, start: 144.49, end: 147.99,
+     note: "'a' on Eb4 144.51-145.00, 'way' from F4 at 145.03, melisma F4->Eb4->C4 held to ~147.95. Suno had 142.859-145.542"}
+  # --- "don't burn", chorus 1 (whispered/unvoiced delivery) ---
+  - {line: 8, word_index: 1, word: "don't", start: 79.33, end: 79.76,
+     note: "confirmed: stop closure 79.29-79.31 after 'scripts', 'd' burst 79.33, whispered vowel decays to 79.75; silence 79.77-79.93. Suno 79.352-79.733 was right within 25 ms"}
+  - {line: 8, word_index: 2, word: burn, start: 79.94, end: 80.63,
+     note: "confirmed: 'b' burst 79.95, vowel 80.0-80.62. Suno start right; Suno end 80.251 was 0.38 s early"}
+  # --- "don't burn", chorus 2 ---
+  - {line: 16, word_index: 1, word: "don't", start: 175.31, end: 175.72,
+     note: "confirmed: closure 175.27-175.29, 'd' burst 175.31-175.35 (Suno 175.346, 35 ms late), whispered vowel to 175.70; silence 175.75-175.91"}
+  - {line: 16, word_index: 2, word: burn, start: 175.93, end: 176.56,
+     note: "confirmed: 'b' burst 175.93, vowel to 176.56. Suno end 176.237 early"}
+  # --- line-final tails where the automatic rule picked up breath/reverb ---
+  - {line: 17, word_index: 5, word: track, start: 185.791, end: 186.92,
+     note: "voicing ends 186.91; 186.95-187.46 is unpitched breath/reverb, then a wordless C5 vocalise 187.50-190.88"}
+  - {line: 18, word_index: 2, word: back, start: 194.385, end: 194.95,
+     note: "whispered vowel 194.43-194.95 (RMS falls below -39 dB at 194.95)"}

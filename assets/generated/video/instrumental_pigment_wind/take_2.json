@@ -1,0 +1,37 @@
+{
+ "shot": "instrumental_pigment_wind",
+ "take": 2,
+ "job": "secondlaw/instrumental_pigment_wind-0b1d085a80",
+ "model": "bytedance/seedance-2.0",
+ "res": "1080p",
+ "duration": 10,
+ "est_usd": 3.7,
+ "est_basis": "10s x 0.37 (@1080p non-video input (per second))",
+ "state": "done",
+ "submitted": 1795845170.914469,
+ "spec": "assets/generated/video/instrumental_pigment_wind/take_2.spec.json",
+ "notes": "round2 continuous-shot prompt (take_1 broken)",
+ "prompt": "Mineral pigment grains on a warm black ground (#0A0908), visible granular sand texture, ground lapis (#26619C), cinnabar (#D2412F), malachite (#1F7A5A) and ochre (#C8902E) pigment, touches of gold leaf (#D4AF37), thin glowing pale-gold (#F3E3B0) and cool-white (#E8F1FF) light linework like hologram outlines or the linework of an astronomical survey plate, matte surfaces, analog film grain, calm, quiet, high detail. Camera completely locked, no pan, no camera movement. A steady gentle wind blows from left to right for the whole shot. The coloured mineral pigment grains keep travelling rightward at a steady pace and leave through the right edge of the frame; fewer and fewer grains lift off at the left, so the stream thins gradually and evenly over the full ten seconds until only a sparse drift of a few grains remains, still moving left to right along faint thin pale-gold and cool-white light threads. Every grain moves rightward, never left, never back. The dark board at the bottom slowly darkens into black. No people, no faces, no hands, no text, no letters or numbers, no symmetric or radial layout, no mandala. Everything moves forward only, never reverses. Slow, calm, quiet motion. One single continuous unbroken shot: no cuts, no dissolves, no cross-fades, no scene change; every change happens gradually. Avoid: glossy, plastic, lens flare, bokeh, nebula, galaxy, space imagery, anime, cartoon, text, letters, numbers, watermark, logo, faces, people, hands, mandala structure, symmetric radial pattern, soft digital blur, oversaturated neon.",
+ "first_frame": "assets/generated/keyframes/instrumental_pigment_wind/instrumental_pigment_wind__v1.png",
+ "last_frame": "assets/generated/keyframes/instrumental_pigment_wind/instrumental_pigment_wind__end.png",
+ "reference_images": [],
+ "reference_audio": null,
+ "file": "assets/generated/video/instrumental_pigment_wind/take_2.mp4",
+ "raw_file": "assets/generated/video/_relay/instrumental_pigment_wind_0b1d085a80.mp4",
+ "probe": {
+  "duration": 10.042,
+  "bytes": 19684177,
+  "streams": [
+   {
+    "codec_type": "video",
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "frames": 241
+   }
+  ]
+ },
+ "gen_secs": 363.8,
+ "latency_secs": 459.3
+}

@@ -1,0 +1,10 @@
+{"audio_id": "53a274a7-0a8f-4bdf-9440-114826948bdf",
+ "source": "Suno audio-analysis, fetched 2026-11-27 (summary; full beat list re-fetchable with the same call)",
+ "bpm": 100, "time_signature": 4, "key": "Bb minor", "duration_s": 216.52,
+ "first_beats": [[0.21881, 3], [0.81907, 4], [1.41935, 1], [2.01941, 2]],
+ "downbeat_examples": [[25.42292, 1], [62.00981, 2], [121.37958, 1], [183.76439, 1], [190.95865, 1]],
+ "beat_interval_s": {"typical": 0.600, "range": [0.594, 0.606]},
+ "sections": [[0, 1, "A"], [1, 22.76, "B"], [22.76, 34.64, "C"], [34.64, 61.08, "C"], [61.08, 76.04, "D"],
+              [76.04, 80.52, "A"], [80.52, 98.56, "E"], [98.56, 117.76, "E"], [117.76, 157.28, "C"],
+              [157.28, 173.4, "D"], [173.4, 176.44, "A"], [176.44, 190.92, "F"], [190.92, 205.6, "E"], [205.6, 216.52, "B"]],
+ "terms": ["song", "female vocals", "synthesizer", "bass instrument", "piano", "pop", "ambient", "electronic", "dreamy ethereal"]}

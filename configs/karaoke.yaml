@@ -1,0 +1,89 @@
+# Karaoke video: same engine and timeline as the full video, calmer (intensity 0.6), plus lyrics.
+name: karaoke
+output: {width: 1920, height: 1080, fps: 30}
+seed: 20261127
+intensity: 0.6            # global multiplier on the background layers (full video: 1.0)
+lyric_offset_ms: 0        # + = lyrics later, - = earlier. Shifts ONLY the lyrics layer.
+ease_beats: 1.5           # parameter easing at section boundaries (1-2 beats)
+fade_seconds: 4.0         # final fade to black ends at the ending's fade_black_by
+
+timing:
+  sections: timing/sections.yaml
+  words: timing/lyrics_words.json
+
+# Layer stack, bottom -> top. Any module layer or footage hook can sit anywhere.
+# blend: normal | screen | add | multiply; opacity 0-1;
+# intensity_weight: opacity *= intensity ** weight (defaults: background/lyrics 0, light/river 0.5, others 1)
+layers:
+  - {id: pigment_ground, module: background, blend: normal, opacity: 1.0}
+  - {id: mandala,        module: mandala,    blend: normal, opacity: 1.0, intensity_weight: 0.5}
+  - {id: particles,      module: particles,  blend: normal, opacity: 1.0}
+  - {id: light_traces,   module: light,      blend: screen, opacity: 1.0, intensity_weight: 1.0}
+  - {id: river,          module: river,      blend: screen, opacity: 1.0, intensity_weight: 1.0}
+  - {id: lyrics,         module: lyrics,     blend: normal, opacity: 1.0}
+
+# Footage hooks (also read from timing/sections.yaml `footage:`). Times are references, e.g.
+#   - {id: test_clip, path: assets/generated/test.mp4, in: "section:instrumental", out: "countdown:9",
+#      insert_after: mandala, blend: screen, opacity: 0.5, grade: true, fit: cover, fade_in: 1, fade_out: 1}
+footage: []
+
+modules:
+  background: {mottle: 0.012, dust: 0.0025}
+  mandala:
+    symmetry: 8
+    grain_spacing: 0.0042     # in mandala radii
+    center: [0.0, -0.145]     # u units (u = min(W,H)) from frame centre: above the lyric band
+    radius: 0.30
+    scales: [1.0, 0.86]       # mandala 2 settles inside mandala 1's light-trace
+    base_angle_deg: 22.5
+    arrive_on_wind: [false, true]
+    coverage_gain: 2.0
+  particles:
+    wind_speed: 0.4           # u/s at wind strength 1
+    turbulence: 0.035
+    max_flight: 9.0
+    motion_samples: 3
+    grain_weight: 2.5
+    lyric_band_dim: 0.55      # airborne grains dim while crossing the lyric band
+    lyric_band: [0.64, 0.95]
+  light: {gain: 0.8, motif_gain: 0.45, covered: 0.5, residual_boost: 0.6, river_yield: 0.8, residual_gain_2: 0.35, width_px: 1.1, glow: 0.7, glow_sigma: 5.0}
+  river: {n_channels: 9, center_y: -0.12, width_px: 1.25, glow: 0.8, line_alpha: 0.75, bank_alpha: 0.12, tick_alpha: 0.035, ticks_max_y: 0.12}
+  lyrics:
+    font: style/fonts/SourceSerif4-Semibold.otf
+    cap_px: 74                # cap height at 1080p (scaled with resolution)
+    top_line_y: 0.705         # top line cap centre, fraction of frame height
+    line_gap_caps: 1.75
+    safe: 0.9                 # title-safe fraction
+    lead_in_s: 1.5
+    exit_s: 0.6
+    trace_s: 1.0
+    halo_alpha: 0.62
+    band_alpha: 0.30
+    label_cap_px: 22
+    label_s: 2.0
+    instrumental_sections: [instrumental]
+
+grade:
+  grain_sigma: 0.04           # ~4% luminance film grain at mid-grey (3-5%)
+  grain_size: 1.0
+  grain_seed: 1951
+  vignette: 0.22
+  chroma_knee: 0.55
+
+audio:
+  backing: inputs/stems/instrumental.wav
+  vocals: inputs/stems/vocals.wav
+  full: inputs/song.wav
+  guide_vocal_gain_db: -12.0
+  limiter_ceiling_db: -1.0    # guide mix: lookahead limiter only if the sum would exceed this
+
+encode:
+  crf: 18
+  maxrate: 40M               # VBV cap (H.264 High@4.2-safe for TVs); film grain otherwise pushes >100 Mb/s
+  bufsize: 60M
+  preset: slow
+  audio_bitrate: 320k
+  outputs:
+    backing: out/second_law_karaoke_backing.mp4
+    guide: out/second_law_karaoke_guide.mp4
+    full: out/second_law_karaoke_full.mp4

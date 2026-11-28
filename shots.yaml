@@ -1,0 +1,111 @@
+# Generated-shot list (proposal, pending artist approval).
+# Times are approximate and follow the provisional timing/sections.yaml (song clock, s);
+# re-read section start/end from sections.yaml when integrating, not these numbers.
+# Hard rules for every shot: never the mandala's structure (no radial/symmetric layouts),
+# no text/lyrics/numbers, no faces/people/hands, no likeness of Henrietta Lacks.
+# Prompts = style/prompt.txt POSITIVE + shot text; negative = style/prompt.txt NEGATIVE.
+# Keyframes: assets/generated/keyframes/<shot_id>/  (see assets/generated/manifest.json)
+# Status: keyframes only. No video until the artist approves on review/keyframes.html.
+
+style_prompt: style/prompt.txt
+aspect: "16:9"
+keyframe_size: 1672x941 (what gpt-image via Codex returned; ~16:9, scale to 1920x1080 at integration)
+
+shots:
+  - id: intro_grains_fall
+    section: intro
+    time_range: [~3, ~22]          # before the Verse 1 countdown (~22.6)
+    duration_s: 10                 # one clip, slowed/looped; ends before countdown
+    purpose: >
+      A few single mineral grains fall slowly through darkness into a thin
+      horizontal line of pale-gold light; where a grain touches the light it
+      leaves a faint ring of linework. Opens the song's "information is kept" idea.
+    transition: true               # start = grain in the air, end = grain landed, light ripple
+    keyframes: {start_variants: 3, end_frame: 1}
+    reused_by_full_video: yes      # full video uses it at full opacity as the opening shot
+    karaoke_usage: >
+      blend layer, screen mode, ~35% opacity, centre-weighted mask that keeps
+      the lower-middle lyric band clear.
+    layer_position: above pigment_ground, under mandala (and under light_traces)
+
+  - id: pigment_texture_plates
+    section: verse1, chorus1, verse2, chorus2 (all mandala build sections)
+    time_range: [~25, ~176]
+    duration_s: still              # still plates, no video needed
+    purpose: >
+      Flat, top-down, edge-to-edge macro plates of ground mineral pigment
+      (lapis, cinnabar, malachite, ochre, with gold-leaf flecks). Non-structural
+      texture only: used to re-texture the code-rendered mandala grains, clipped
+      to the mandala layer's alpha. They never define shape.
+    transition: false
+    keyframes: {start_variants: 4, end_frame: 0}   # one plate per pigment family
+    reused_by_full_video: yes
+    karaoke_usage: >
+      texture overlay clipped to mandala alpha, soft-light/multiply, ~25% opacity
+      (adds granularity only; mandala colour stays procedural).
+    layer_position: directly over mandala (clipped to it), under particles and light_traces
+
+  - id: ground_grain_plate
+    section: all (whole song background)
+    time_range: [0, ~214]
+    duration_s: still              # still plate; slow procedural drift applied in code
+    purpose: >
+      Warm-black ground with a sparse, uneven dusting of stray pigment grains
+      and faint scratches, like the empty sand-mandala board. Gives the
+      background layer real granularity behind everything.
+    transition: false
+    keyframes: {start_variants: 2, end_frame: 0}
+    reused_by_full_video: yes
+    karaoke_usage: >
+      replaces/overlays the pigment_ground fill, normal blend ~40% opacity,
+      darkened further under the lyric band.
+    layer_position: bottom of stack (pigment_ground), under everything
+
+  - id: instrumental_pigment_wind
+    section: instrumental
+    time_range: [~82, ~118]        # ends before the Verse 2 countdown (~118.6)
+    duration_s: 10                 # 2 clips chained or one looped; always moving forward (L->R)
+    purpose: >
+      Loose pigment carried on a steady left-to-right wind: streams and gusts of
+      coloured grains across the frame, thin light threads trailing behind.
+      Adds depth to the procedural particle scatter; never shows mandala shape.
+    transition: true               # start = dense gust, end = thinning drift (scatter 0.25 -> 0.85)
+    keyframes: {start_variants: 3, end_frame: 1}
+    reused_by_full_video: yes
+    karaoke_usage: >
+      blend layer, screen/add, ~30% opacity, under the centred "instrumental"
+      label (no lyrics in this section, so slightly stronger than elsewhere).
+    layer_position: above mandala, under particles (procedural grains stay on top)
+
+  - id: verse2_cell_division_light
+    section: verse2
+    time_range: [~121, ~158]
+    duration_s: 10                 # slow, abstract; looped/slowed under the verse
+    purpose: >
+      Abstract cell division drawn only in thin light lines on warm black: one
+      round outline pinches and becomes two, then four, like a survey-plate
+      diagram. "A thousand echoes" without any person, face or photograph.
+      No likeness of Henrietta Lacks; no microscopy photo look.
+    transition: true               # start = one cell outline, end = several divided outlines
+    keyframes: {start_variants: 3, end_frame: 1}
+    reused_by_full_video: yes
+    karaoke_usage: >
+      blend layer, screen, ~20% opacity, offset to the upper/outer frame and
+      masked out of the lyric band; sits behind the forming second mandala.
+    layer_position: above pigment_ground, under mandala (inside the hologram light-trace)
+
+  - id: outro_braided_river
+    section: gap, outro, ending
+    time_range: [~176, ~214]
+    duration_s: 10                 # forward-only course change; frozen under "Never travels back"
+    purpose: >
+      Aerial view of a braided river, rendered as thin pale-gold/cool-white light
+      channels over dark gravel bars with faint pigment sediment. Used as a trace
+      source for modules/river (channel paths) and as a faint texture under it.
+    transition: true               # start = channels A, end = flow moved to a new channel
+    keyframes: {start_variants: 3, end_frame: 1}
+    reused_by_full_video: yes
+    karaoke_usage: >
+      trace reference for river/channels.py plus blend layer, screen ~25% opacity,
+      fading out with the river lines (old channels first) by ~214.
+    layer_position: above pigment_ground, under river (procedural light lines on top)

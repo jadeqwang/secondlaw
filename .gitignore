@@ -1,0 +1,18 @@
+# media and render outputs (large; regenerate with make)
+layers/
+out/
+inputs/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.flac
+# relay bookkeeping (contains account / KV ids)
+assets/generated/video/_relay/
+# local env / caches
+.env
+work/
+__pycache__/
+.pytest_cache/
+.venv/
+*.lock
