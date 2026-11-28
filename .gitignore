@@ -1,6 +1,6 @@
 # media and render outputs (large; regenerate with make)
 layers/
-out/
+out/*
 inputs/
 *.mp4
 *.mov
@@ -16,3 +16,7 @@ __pycache__/
 .pytest_cache/
 .venv/
 *.lock
+!out/VERIFY.md
+!out/prev_v1/
+out/prev_v1/*
+!out/prev_v1/VERIFY_v1.md

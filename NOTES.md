@@ -71,3 +71,8 @@
 - Conform revised: all-intra x264 added grain shimmer (consecutive-frame diff x4) -> back to GOP 30 CRF 12; holds now done by the engine (`hold_last: true` re-uses the clip's own last decoded frame -> bit-identical hold, no keyframe tick). Cell clip only advances every other source frame (12 fps cadence) -> `decimate: 2` before minterpolate (removed the slow-mo judder).
 - Looked at out/stills/footage_*.png (tools/footage_stills.sh): lyrics clear at all verse 2 / outro line starts; first/last frames of each hook hash-identical to the v1 render (fades start/end at exactly 0, no pop). Tweaks: intro grade_amount 0.25 (grain read grey); wind mask extended to the frame bottom (clip's gravel floor read as a table-top horizon).
 - Previous deliverables moved to out/prev_v1/ (+ frame_hashes_v1.txt, VERIFY_v1.md). 19 GB free before render.
+
+## 2026-11-28 ~10:15 — footage step 3: rendered + verified
+- `make layers composite encode` done (layers 33.2 min, composite 5.7 min, encode ~1 min; preview 2.1 min). 3 MP4s 216.533 s, audio MD5-identical to v1; only frames inside the 4 hook ranges differ from v1; `--at` vs full-render hashes match at 12 frames in the clip ranges (incl. holds); `make test` passes; contact sheet re-checked. Details: out/VERIFY.md section 7.
+- Disk dipped to ~4 GB free during the layers pass (chunks + old .mov coexist); 14 GB free after.
+- Still plates (pigment_texture_plates, ground_grain_plate) not integrated; how-to noted in VERIFY.md section 7.
