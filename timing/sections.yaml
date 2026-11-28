@@ -542,3 +542,30 @@ footage:
     - 0.97
     band_feather: 0.06
     band_floor: 0.35
+- id: plate_ground_grain
+  path: assets/generated/keyframes/ground_grain_plate/ground_grain_plate__v1.png
+  in: section:intro
+  insert_after: pigment_ground
+  blend: normal
+  opacity: 0.4
+  grade: false
+  filter: lanczos
+  fade_in: 0
+  fade_out: 0
+  drift:
+    from: section:intro
+    to: fade_black:ending
+    scale:
+    - 1.06
+    - 1.16
+    pan:
+    - - -0.02
+      - 0.0
+    - - 0.02
+      - -0.012
+  mask:
+    band:
+    - 0.62
+    - 0.97
+    band_feather: 0.06
+    band_floor: 0.5

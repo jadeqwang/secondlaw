@@ -191,3 +191,25 @@ footage:
       band: [0.64, 0.97]
       band_feather: 0.06
       band_floor: 0.35
+  # Still plate (shots.yaml ground_grain_plate, v1 = wooden board; v2's pigment heap + gold arc in the
+  # top-left corner competed with the mandala/light traces). Listed LAST so that, inserted after
+  # pigment_ground, it sits directly on the ground and under the three clips above (bottom of stack).
+  - id: plate_ground_grain
+    path: assets/generated/keyframes/ground_grain_plate/ground_grain_plate__v1.png
+    in: "section:intro"               # whole song; the global fade takes it to black with everything else
+    insert_after: pigment_ground
+    blend: normal
+    opacity: 0.40
+    grade: false                      # already in the palette (warm black + pigment flecks)
+    filter: lanczos                   # 1672x941 -> cover-fit at the largest drift zoom (aspect crop ~1 px)
+    fade_in: 0                        # present from frame 0, like the ground itself
+    fade_out: 0
+    drift:                            # slow forward push-in + pan, linear in song time: never frozen, never reverses
+      from: "section:intro"
+      to: "fade_black:ending"
+      scale: [1.06, 1.16]
+      pan: [[-0.02, 0.0], [0.02, -0.012]]
+    mask:                             # darker under the lyric band (ground shows through)
+      band: [0.62, 0.97]
+      band_feather: 0.06
+      band_floor: 0.5

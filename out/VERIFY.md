@@ -167,3 +167,34 @@ rejected because it made the grain shimmer (4x the frame-to-frame difference). T
 **Still plates (not integrated, out of scope)**
 * `pigment_texture_plates`: an image hook clipped to the mandala alpha would need one more engine feature, `clip_to: mandala`, i.e. multiplying alpha by that layer's alpha. Use soft-light/multiply at ~25%, with one plate per pigment family or a mosaic.
 * `ground_grain_plate`: an image hook `insert_after: pigment_ground`, normal blend ~40%, with `mask.band` (`band_floor` ~0.5) to darken under the lyrics. It would need a slow procedural drift (`offset` animated over time) to avoid a frozen look.
+
+## 8. Ground grain plate (2026-11-28)
+
+The v2 deliverables (section 7) are now in `out/prev_v2/`, together with `frame_hashes_v2.txt`, `VERIFY_v2.md` and `contact_sheet_v2.png`. `out/prev_v1/` is unchanged.
+
+**Plate choice: v1 (wooden board).** I rendered A/B stills of both at 40% (intro, verse 1, instrumental, verse 2, outro). v2's stone field is good, but its top-left corner holds a pigment heap and a gold arc with sparkle crosses. At 40% these read as a fixed composition element: a static "light trace" that competes with the mandala and the procedural light traces/river. Removing them would need a crop of about 1.5x on a 1672 px source. v1 is evenly warm black with sparse flecks. At 40% the board grain is barely legible, and the frame mean moves only from (10, 9, 8) to (14, 12, 10) on an empty intro frame.
+
+**Layering:** hook `plate_ground_grain` in `timing/sections_params.yaml` (listed last, `insert_after: pigment_ground`). The stack is now
+pigment_ground → plate → river clip → cell clip → intro clip → mandala → wind clip → particles → light → river → lyrics.
+* normal blend at 0.40, no palette grade
+* lyric band 0.62–0.97 at half strength (`band_floor 0.5`), so the bare ground shows through more under the text
+* present from frame 0 with no hook fade. The global fade to black takes it out together with everything else (frames ≥ 6430 are hash-identical to v2, i.e. black).
+
+**Drift:** Lanczos cover-fit once to 2228x1254 (largest zoom 1.16; the aspect crop is about 1 px). Then each frame is a cv2 Lanczos4 affine. Zoom goes 1.06 → 1.16 and the view centre goes (−0.02, 0) → (+0.02, −0.012), both linear from `section:intro` to `fade_black:ending`. That is about 0.4–0.8 px/s: a slow push-in with a lateral drift. It never reverses and never shows an edge (coverage is asserted at load, and tested).
+
+**Engine changes**
+* `Footage`: `filter` (ffmpeg scaler) and `drift` for still images (`engine/compose.py`)
+* `--layers --base-only` / `make base`: rebuilds only the base cache. The module ProRes layers don't change for a hook below the lyrics. A full `make layers` would have needed ~10 GB of temporary headroom, which the disk didn't have.
+* new `tests/test_footage_drift.py`: determinism and order independence, forward-only, coverage, and that a bad pan is rejected
+* `tools/ground_stills.sh`
+* README footage section updated
+
+**Checks**
+* Stills `out/stills/ground_*.png` (intro 0/3/12/22.4, all 18 line starts, instrumental 85/100/115, outro 177.5/200/205, fade 210.5–216.4): I looked at all of them. Lyrics and the INSTRUMENTAL label are fully legible. The plate reads as a fine warm grain/fleck texture, not as a board photo. It stays under the mandala and the clips.
+* Contact sheet at every line start (`make stills`): all 18 lines are legible.
+* Determinism: `render --at` (separate processes, before the full render) vs the full-render hashes match at frames 0, 90, 360, 751, 1621, 2550, 3000, 3450, 4494, 5727, 6000, 6375 and 6435.
+* Full render vs v2: frames 0–6429 differ (the plate covers the whole song). Frames 6430 and 6432–6495 are identical (black after the fade).
+* Durations: all three MP4s are 216.533 s. The audio streams are MD5-identical to v2/v1 (backing 60a984ed…, guide 38356195…, full b36bf295…).
+* `make test` passes (4 tests).
+* Render time (12 workers): `make base` 19.5 min, `make composite encode` 6.6 min, `make preview` 2.4 min. The base cache is 5.1 GB (it was 4.1 GB: the plate texture compresses worse losslessly). MP4s are ~1.256 GB each (the 40 Mb/s cap holds).
+* Disk: 9.6 GB free at the start, 8.5 GB after the base pass, 4.7 GB at the end (prev_v2 holds 3.8 GB).

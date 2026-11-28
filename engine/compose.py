@@ -84,6 +84,17 @@ class Footage:
         radial: {center: [0.5, 0.4], r: [0.3, 0.8], floor: 0.0, invert: false}
                                     centre in frame fractions, radii in u = min(W, H): weight 1 inside r0,
                                     floor beyond r1 (invert: floor inside r0, 1 beyond r1)
+      filter: lanczos               ffmpeg scaler for the fit (default bicubic)
+
+    Still images only - slow forward drift so a whole-song plate never looks frozen:
+      drift:
+        from: "section:intro"       drift times (refs); u = clip((t - from) / (to - from), 0, 1), linear
+        to: "fade_black:ending"     (defaults: hook in / out)
+        scale: [1.06, 1.16]         zoom at u=0 -> u=1 (about the frame centre; must stay >= 1)
+        pan: [[-0.02, 0.0], [0.02, -0.012]]   view-centre offset at u=0 -> u=1 (fractions of the image)
+      The image is fitted once (crop to the frame aspect, `filter` upscale) at the largest zoom, then
+      each frame is a Lanczos affine resample of it: a pure function of t, monotonic (zoom and pan never
+      reverse), and checked at load so the image always covers the frame (edges never show).
     """
     IMAGE_EXT = {".png", ".jpg", ".jpeg", ".webp", ".tif", ".tiff", ".exr"}
 
@@ -108,6 +119,42 @@ class Footage:
         dx, dy = hook.get("offset", [0.0, 0.0])
         self.shift = (int(round(float(dx) * W)), int(round(float(dy) * H)))
         self._mask = self._build_mask(hook.get("mask"))
+        self.filter = str(hook.get("filter", "bicubic"))
+        self.drift = self._build_drift(hook.get("drift"))
+
+    def _build_drift(self, d):
+        if not d:
+            return None
+        assert self.is_image, "drift is only supported for still images"
+        t0 = self.p.resolve_time(d["from"]) if "from" in d else self.t_in
+        t1 = self.p.resolve_time(d["to"]) if "to" in d else self.t_out
+        assert math.isfinite(t1) and t1 > t0, "drift needs a finite `to` after `from`"
+        s0, s1 = (float(v) for v in d.get("scale", [1.0, 1.0]))
+        (px0, py0), (px1, py1) = d.get("pan", [[0.0, 0.0], [0.0, 0.0]])
+        dr = dict(t0=t0, t1=t1, s=(s0, s1), pan=((float(px0), float(py0)), (float(px1), float(py1))))
+        # coverage: at zoom s the view half-extent is 1/(2s) of the fitted image; |pan| must fit in the rest
+        # (checked at both ends; zoom and pan are linear in u, so the margin is linear too and the ends suffice)
+        smax = max(dr["s"])
+        for s_, (px, py) in zip(dr["s"], dr["pan"]):
+            assert s_ >= 1.0, "drift scale must be >= 1"
+            lim = (1.0 - 1.0 / s_) / 2.0  # minus 2 fitted-image px of slack for the resampling kernel
+            assert abs(px) <= lim - 2.0 / (self.W * smax) and abs(py) <= lim - 2.0 / (self.H * smax), \
+                f"drift pan {px, py} would show edges at scale {s_}"
+        return dr
+
+    def _drift_xform(self, t):
+        """2x3 inverse affine (output pixel -> fitted-image pixel) at song time t."""
+        dr = self.drift
+        u = min(1.0, max(0.0, (t - dr["t0"]) / (dr["t1"] - dr["t0"])))
+        s = dr["s"][0] + (dr["s"][1] - dr["s"][0]) * u
+        px = dr["pan"][0][0] + (dr["pan"][1][0] - dr["pan"][0][0]) * u
+        py = dr["pan"][0][1] + (dr["pan"][1][1] - dr["pan"][0][1]) * u
+        Wp, Hp = self._img.shape[1], self._img.shape[0]
+        kx, ky = Wp / self.W, Hp / self.H
+        a, b = kx / s, ky / s
+        cx = (0.5 - self.W / 2) * a + Wp / 2 + px * Wp - 0.5
+        cy = (0.5 - self.H / 2) * b + Hp / 2 + py * Hp - 0.5
+        return np.array([[a, 0.0, cx], [0.0, b, cy]], np.float64)
 
     def _build_mask(self, m):
         if not m:
@@ -164,14 +211,20 @@ class Footage:
 
     def _vf(self):
         fit = self.h.get("fit", "cover")
+        fl = self.filter
+        if self.drift is not None:  # fit once at the largest zoom; per-frame resample in frame()
+            smax = max(self.drift["s"])
+            sw, sh = (int(math.ceil(v * smax / 2) * 2) for v in (self.W, self.H))
+            return (f"scale={sw}:{sh}:force_original_aspect_ratio=increase:flags={fl},"
+                    f"crop={sw}:{sh},format=rgba")
         if fit == "cover" and self.scale != 1.0:
             sw, sh = (int(math.ceil(v * self.scale / 2) * 2) for v in (self.W, self.H))
-            return (f"scale={sw}:{sh}:force_original_aspect_ratio=increase:flags=bicubic,"
+            return (f"scale={sw}:{sh}:force_original_aspect_ratio=increase:flags={fl},"
                     f"crop={self.W}:{self.H},format=rgba")
         if fit == "contain":
-            return (f"scale={self.W}:{self.H}:force_original_aspect_ratio=decrease:flags=bicubic,"
+            return (f"scale={self.W}:{self.H}:force_original_aspect_ratio=decrease:flags={fl},"
                     f"pad={self.W}:{self.H}:(ow-iw)/2:(oh-ih)/2:color=black@0,format=rgba")
-        return (f"scale={self.W}:{self.H}:force_original_aspect_ratio=increase:flags=bicubic,"
+        return (f"scale={self.W}:{self.H}:force_original_aspect_ratio=increase:flags={fl},"
                 f"crop={self.W}:{self.H},format=rgba")
 
     def _start(self, n):
@@ -215,8 +268,19 @@ class Footage:
                 out = subprocess.run(["ffmpeg", "-v", "error", "-i", str(self.path), "-vf", self._vf(),
                                       "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgba", "-"],
                                      capture_output=True, check=True).stdout
-                self._img = np.frombuffer(out, np.uint8).reshape(self.H, self.W, 4)
-            rgba = self._img
+                if self.drift is not None:
+                    smax = max(self.drift["s"])
+                    sh, sw = (int(math.ceil(v * smax / 2) * 2) for v in (self.H, self.W))
+                    self._img = np.frombuffer(out, np.uint8).reshape(sh, sw, 4)
+                else:
+                    self._img = np.frombuffer(out, np.uint8).reshape(self.H, self.W, 4)
+            if self.drift is not None:
+                import cv2
+                rgba = cv2.warpAffine(self._img, self._drift_xform(t), (self.W, self.H),
+                                      flags=cv2.INTER_LANCZOS4 | cv2.WARP_INVERSE_MAP,
+                                      borderMode=cv2.BORDER_REFLECT)
+            else:
+                rgba = self._img
         else:
             fps = self._probe()
             n = int(math.floor((t - self.t_in + self.src_start) * fps + 1e-6))

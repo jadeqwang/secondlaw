@@ -76,7 +76,25 @@ footage:
     # mask: {band: [0.64, 0.97], band_feather: 0.06, band_floor: 0.0,       # keep the lyric band clear
     #        radial: {center: [0.5, 0.45], r: [0.35, 0.95], floor: 0.25, invert: false}}  # r in min(W,H)
     # export_layer: true   # also export layers/<id>.mov (off by default: the clip is already a file)
+    # filter: lanczos      # ffmpeg scaler for the fit (default bicubic)
 ```
+Still images (`.png`, `.jpg`, ...) can also `drift`, so that a whole-song plate never looks frozen:
+```yaml
+    drift:                       # still images only
+      from: "section:intro"      # u = clip((t - from) / (to - from), 0, 1); defaults: hook in / out
+      to: "fade_black:ending"
+      scale: [1.06, 1.16]        # zoom about the frame centre at u = 0 -> 1 (>= 1)
+      pan: [[-0.02, 0.0], [0.02, -0.012]]   # view-centre offset at u = 0 -> 1 (fractions of the image)
+```
+The image is fitted once at the largest zoom (aspect crop, then `filter` upscale) and each frame is a
+Lanczos affine resample of it: a pure function of t, linear in time (zoom and pan never reverse), and
+checked at load so the image always covers the frame. `ground_grain_plate` (v1) is wired up this way:
+hook `plate_ground_grain` in `timing/sections_params.yaml`, normal 40% directly on `pigment_ground`
+(listed last so the clips sit above it), lyric band at half strength. Stills: `sh tools/ground_stills.sh`.
+
+After changing only hooks below `lyrics`, `make base composite encode` is enough: `make base` rebuilds
+just the base cache and skips the ProRes layer export (module layers are unchanged), which saves time
+and ~18 GB of temporary disk.
 Time references also accept `fade_black:ending` (the section's `fade_black_by`).
 
 The four approved generated clips are wired up this way in `timing/sections_params.yaml`. Each hook's

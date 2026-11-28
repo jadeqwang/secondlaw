@@ -4,6 +4,8 @@
   python -m engine.render --at 1:23 --dump-layers   + each layer as RGBA PNG
   python -m engine.render --layers                  every layer -> layers/<id>.mov (ProRes 4444, alpha)
                                                     + lossless base cache (layers/_cache) for compositing
+  python -m engine.render --layers --base-only      only the base cache (no ProRes export): enough for
+                                                    --composite after a change to a hook below the lyrics
   python -m engine.render --composite               base cache + lyrics (+ layers above) + grade -> out/picture.mp4
   python -m engine.render --full                    --layers then --composite
   python -m engine.render --direct                  full-res picture in one in-memory pass (no layer files)
@@ -250,13 +252,13 @@ def cmd_layers(args, overrides):
     comp = C.Compositor(p)
     # footage hooks are already files: they go into the base cache but get no ProRes export of their own
     # unless the hook says `export_layer: true` (saves ~1.5 GB per 40 s clip)
-    ids = args.layer_ids.split(",") if args.layer_ids else [
+    ids = [] if args.base_only else args.layer_ids.split(",") if args.layer_ids else [
         L["id"] for L in comp.stack if L.get("kind") != "footage" or L.get("export_layer", False)]
     layer_dir = ROOT / "layers"
     cache = layer_dir / "_cache"
     # only layers at/above the lyrics requested (e.g. --layer-ids lyrics): keep the base cache as is
     top_ids = {L["id"] for L in comp.stack[comp.split:]}
-    top_only = set(ids) <= top_ids
+    top_only = set(ids) <= top_ids and not args.base_only
     if not top_only:
         if cache.exists() and not args.frames:
             shutil.rmtree(cache)
@@ -368,6 +370,7 @@ def main(argv=None):
     ap.add_argument("--layers", action="store_true")
     ap.add_argument("--layer-format", default="prores", choices=["prores", "png"])
     ap.add_argument("--layer-ids")
+    ap.add_argument("--base-only", action="store_true", help="with --layers: rebuild only the base cache")
     ap.add_argument("--composite", action="store_true")
     ap.add_argument("--full", action="store_true")
     ap.add_argument("--preview", action="store_true")
