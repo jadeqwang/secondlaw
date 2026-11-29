@@ -84,3 +84,7 @@
 - v2 deliverables moved to out/prev_v2/ (+ frame_hashes_v2.txt, VERIFY_v2.md, contact_sheet_v2.png).
 - ~13:15 `make base` done: 1167.5 s (19.5 min, 12 workers). Base cache 5.1 GB (was 4.1: the plate texture compresses worse losslessly). 8.5 GB free after. ProRes layers/*.mov untouched (still the 09:58-10:00 v2 files; unchanged by a below-lyrics hook). `make composite encode` started.
 - ~13:10 plate render done + verified: `make composite encode` 6.6 min, preview 2.4 min. 3 MP4s 216.533 s, audio MD5 = v2; --at vs full hashes match at 13 frames; frames >= 6430 (black) identical to v2; contact sheet + ground_* stills checked; make test passes (4). Disk 4.7 GB free (prev_v2 = 3.8 GB). Details: out/VERIFY.md section 8.
+
+## 2026-11-28 — handoff + cleanup
+- HANDOFF.md written (start here). ../README.md points to it.
+- Deleted exact duplicates/old: out/prev_v1/*.mp4 (v1 renders, 3.6 GB; VERIFY_v1.md + hashes kept), assets/generated/video/_relay/*.mp4 (byte-identical to take_N.mp4). out/stills/ground_lineNN_*.png hardlinked to identical line_NN.png. Kept out/prev_v2 as rollback; ../inputs untouched.
